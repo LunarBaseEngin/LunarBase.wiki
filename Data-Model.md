@@ -17,7 +17,7 @@ Log system is first of all we implemented, every command user commits is recorde
 **Schema Free**, all properties is added on demand. As what the example illustrates, name ,age, payment, date appears when new records inserted. In the future, the comming data may includes new properties like address, school, LunarBase recognizes these, and store them automatically:
 property@ name, age, payment, date, degree, favorate......
 
-**Remark**:
+**Remark**:  
 Properties of a Data Application is the very first thing need to be clear when start to design and program in old days. But now, the data types variants much more frequently than before, no one has the capability to know the future category a bunch of data belongs to.
 
 This is what the industry calls ** Scalability** and Flexibility, an advantage of NoSQL database.
