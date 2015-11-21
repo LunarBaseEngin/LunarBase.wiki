@@ -1,12 +1,12 @@
 Following the examples to get started:
 
-**## Step 0 CreateDB:  **
+**## Case 0 CreateDB:  **
 
  String creation_conf = "/home/feiben/EclipseWorkspace/LunarBaseTutorial/creation.conf";  
  LunarDB.getInstance().createDB(creation_conf);  
  LunarDB.getInstance().closeDB();  
 
-**## Step 1 Insert records and query: ** 
+**## Case 1 Insert records and query: ** 
 
 String db_root = "/home/feiben/DBTest/SeventhDB";  
 DBTaskCenter tc = new DBTaskCenter(db_root);  
