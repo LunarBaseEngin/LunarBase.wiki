@@ -1,4 +1,4 @@
-Following the examples to get started:
+Following the examples to get started. Runnable java examples are under the folder "https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/Examples", clone this project to your desktop, and run it for yourself:
 
 **## Case 0 CreateDB:  **
 
