@@ -12,4 +12,6 @@
 
 7 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
-8 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
+8 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
+
+9 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
