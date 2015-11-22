@@ -7,7 +7,7 @@ Following the examples to get started. Runnable java examples are under the fold
  LunarDB.getInstance().closeDB();  
 ```
 **## Case 1 Insert records and query: ** 
-
+```
 String db_root = "/home/feiben/DBTest/SeventhDB";  
 DBTaskCenter tc = new DBTaskCenter(db_root);  
  		
@@ -39,3 +39,4 @@ DBTaskCenter tc = new DBTaskCenter(db_root);
   * Step 4: Must not forget to shut down the db.  
   */  
  tc.shutdownDB();
+```
