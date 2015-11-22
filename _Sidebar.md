@@ -8,7 +8,7 @@
 
 4 [query](https://github.com/LunarBaseEngin/Application/wiki/Query)
 
-5 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption-for-a-cluster)
+5 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
 6 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
 
