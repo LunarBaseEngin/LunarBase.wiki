@@ -1,13 +1,15 @@
 As of now, LunarBase only runs on X86+Linux platform. There are five files the engine includes:  
 
 ``` 
-/* LunarBase Engin, an event driven engine that manages index, 
+/* 
+ * LunarBase Engin, an event driven engine that manages index, 
  * hash storage, data input and output, 
  * memory and lunarVFS. 
  */  
 lunarbase_engin_build_20151118_v0.8.jar  
   
-/* basic IO library, interacts with linux file system 
+/* 
+ * basic IO library, interacts with linux file system 
  * for data serialization and deserialization. 
  */  
 libLinux_X86_64_IOL0_LLHT.so   
@@ -18,10 +20,11 @@ libLunar_X86_64_MMU.so
 /* Java wrapper of MMU, for easy use in java enviroment. */  
 lunar_mmu_build_20151102.jar   
 
-/* Lunar virtual file system, manages the internal 
+/* 
+ * Lunar virtual file system, manages the internal 
  * block data storage structure . 
  */  
 lunar_virtual_file_system_build_20151102.jar  
 ```
 
-    For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following the getting-started examples to the advanced topics will make the learning curve quite smooth.
+For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following the getting-started examples to the advanced topics will make the learning curve quite smooth.
