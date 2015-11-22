@@ -6,7 +6,7 @@
 
 2 [data model](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
 
-3 [insert](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
+3 [insert](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
 4 [query](https://github.com/LunarBaseEngin/Application/wiki/Query)
 
