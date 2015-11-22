@@ -27,4 +27,4 @@ lunar_mmu_build_20151102.jar
 lunar_virtual_file_system_build_20151102.jar  
 ```
 
-For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following the getting-started examples to the advanced topics will make the learning curve quite smooth.
+For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following from the getting-started examples to the advanced topics will make the learning curve quite smooth.
