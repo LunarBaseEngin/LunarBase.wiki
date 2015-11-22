@@ -12,7 +12,7 @@
 
 4.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)
 
-4.2 [Interpreter Pattern: complex query conditions](InterpreterPattern)
+4.2 [Interpreter Pattern: complex query conditions](https://github.com/LunarBaseEngin/Application/wiki/InterpreterPattern)  
 
 5 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
