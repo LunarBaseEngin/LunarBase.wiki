@@ -9,6 +9,21 @@ Following the examples to get started. Runnable java examples are under the fold
  LunarDB.getInstance().createDB(creation_conf);  
  LunarDB.getInstance().closeDB();  
 ```
+
+Where within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
+and the name is ```SeventhDB```.
+``` 
+# ----------------#  
+# Global settings #  
+# --------------- #  
+
+root_path=/home/feiben/DBTest/  
+
+database_name = SeventhDB  
+```
+
+So the db root is ```/home/feiben/DBTest/SeventhDB```. The DBTaskCenter knowns from where to create the engine instance:
+ 
 **## Case 1 Insert records and query: ** 
 ```
 String db_root = "/home/feiben/DBTest/SeventhDB";  
