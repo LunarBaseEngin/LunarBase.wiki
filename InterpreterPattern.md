@@ -47,7 +47,7 @@ It is an interpreter pattern that we need.  The following example is an query wi
 
 ```OpsStack``` pushes data and operations into a stack, and execute them one by one. It is a very simple interpreter. The complete example is [Interpreter](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/ExamplesAdvanced/Case0Interpreter.java).
 
-For very big data sets, say 10 million records ids need to computer AND, OR or something else, we need to introduce map-reduce methodology to speed up the procedure. We split 10 million ids to 10 cpu core, if has, 
-sort them and put the result together. Our advanced topics will do this for you.
+For very big data sets, say 10 million records ids need to computer AND, OR or something else, we have to introduce map-reduce methodology to speed up the procedure. We split 10 million ids to 10 cpu cores, if has, 
+sort them and put the results together. Our advanced topics will do this for you.
 
 
