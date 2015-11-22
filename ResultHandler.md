@@ -23,7 +23,7 @@ public class ResultOrderBy implements LHandler<Event, Void> {
 		}   
 ```
 
-Then we register it, of course the original one is replaced:
+Then we register it, of course the original one is replaced. The complete code is [SortByComplete](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/Examples/Case6SortBy.java):
 
 ``` 
  String db_root = "/home/feiben/DBTest/SeventhDB";  
