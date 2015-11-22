@@ -2,6 +2,8 @@
 
 2 [summary](https://github.com/LunarBaseEngin/Application/wiki/Summary)
 
+2.1 [System Preparation]()
+
 3 [data model](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
 
 4 [query](https://github.com/LunarBaseEngin/Application/wiki/Query)
