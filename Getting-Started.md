@@ -1,11 +1,11 @@
 Following the examples to get started. Runnable java examples are under the folder "https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/Examples", clone this project to your desktop, and run it for yourself:
 
 **## Case 0 CreateDB:  **
-
+```
  String creation_conf = "/home/feiben/EclipseWorkspace/LunarBaseTutorial/creation.conf";  
  LunarDB.getInstance().createDB(creation_conf);  
  LunarDB.getInstance().closeDB();  
-
+```
 **## Case 1 Insert records and query: ** 
 
 String db_root = "/home/feiben/DBTest/SeventhDB";  
