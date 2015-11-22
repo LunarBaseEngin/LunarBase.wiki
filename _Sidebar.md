@@ -12,6 +12,8 @@
 
 4.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)
 
+4.2 [Interpreter Pattern: complex query conditions](InterpreterPattern)
+
 5 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
 6 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
