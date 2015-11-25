@@ -8,7 +8,7 @@ with a self-contained big cache system, enabled concurrency, high throughput cap
 
 Free scalable, document-oriented without predefined schema, as all NoSQL database designed for;stem
 
-Benefit from the principle of Google Big table, LunarBase has extremely fast retrieval speed;
+Benefit from the principle of NoSQL database, LunarBase has extremely fast retrieval speed, within 20-ms response time for a normal X86 server;
 
 for multiple purpose. One DB for both data storage and search, and even full text engin with simple word parsing plugins;
 
