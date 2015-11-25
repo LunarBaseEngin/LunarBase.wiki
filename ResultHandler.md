@@ -25,7 +25,7 @@ public class ResultOrderBy implements LHandler<Event, Void> {
 
 Any customized handler must implement the ```LHandler``` interface ```execute(Event evt)```. Here this example deal with the event ```QueryResult```, and returns ```null```. We use ```Void``` as the return value for simplicity.  
 
-Then we register it, of course the original one is replaced. The complete code is [SortByComplete](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/Examples/Case6SortBy.java):
+Then we register it, of course the original one will be replaced. The complete code is [SortByComplete](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/Examples/Case6SortBy.java):
 
 ``` 
  String db_root = "/home/feiben/DBTest/SeventhDB";  
