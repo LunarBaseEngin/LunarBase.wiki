@@ -23,4 +23,4 @@ The query language is quite simple.
  tc.dispatch(sq);  
 ``` 
 
-Under the package of LCG.Examples, you will find a bunch of implementation of how to query. In practice, you need to implement your handler(this what we used special term for internal Event-Driven framework) to deal with query results like above. you may order them by the date, payment, or age. Check out how to do it under the package [EventHandlerPackage](https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/DB/EventHandler/Customized)
+Under the package of LCG.Examples, you will find a bunch of implementation of how to query. In practice, you need to implement your ```LHandler```(this special term is what we used for internal Event-Driven framework) to deal with query results like above. you may order them by the date, payment, or age. Check out how to do this under the package [EventHandlerPackage] (https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/DB/EventHandler/Customized) or this [CustomizedHandler Chapter](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)
