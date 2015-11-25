@@ -22,4 +22,4 @@ A single node supports:
 
 **Memory Consumption**: LunarBase has an internal MMU, will not produce memory fragments after a long time running. This is an very important feature for any server-end middle ware;
 
-**Query speed**: on a 4-core X86 server, mechanical HDD, 8G mem, LunarBase responses a query in 10 ms. If the big cache is opened and all hot data stores in it, the query speed of hot data are extremely fast.
+**Query speed**: on a 4-core X86 server, mechanical HDD, 8G mem, LunarBase responses a query in 20 ms. If the big cache is opened and all hot data stores in it, the query speed of hot data are extremely fast.
