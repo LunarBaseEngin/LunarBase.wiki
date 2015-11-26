@@ -18,7 +18,7 @@ Log system is first of all we implemented, every command user commits is recorde
 **succeed**@ insert: {name=jackson, age=45, degree=master, address=somewhere, payment=2000};  
 ```
 
-**Schema Free**, all properties is added on demand. As what the example illustrates, name, age, payment, date appears when new records inserted. In future, the comming data may includes new properties like address, school, LunarBase recognizes these, and store them automatically:  
+**Schema Free**, all properties is added on demand. As what the example illustrates, name, age, payment, date appears when new records inserted. In future, the comming data may includes new properties like address, school, LunarBase recognizes these, and stores them automatically:  
 ```
 property@ name, age, payment, date, degree, favorite......
 ```
