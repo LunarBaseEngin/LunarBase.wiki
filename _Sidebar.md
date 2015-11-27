@@ -6,7 +6,7 @@
 
 2 [data model](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
 
-3 [create a database](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
+3 [create a database](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
 
 4 [insert records](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
