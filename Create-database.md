@@ -30,4 +30,4 @@ String db_root = "/home/feiben/DBTest/SeventhDB";
 DBTaskCenter tc = new DBTaskCenter(db_root);  
 ```
 
-After we get an instance of DBTaskCenter, we will insert real data into this database and let it do its jobs for you. 
+After we get an instance of DBTaskCenter, we will [insert real data](https://github.com/LunarBaseEngin/Application/wiki/Insert) into this database and let it do its jobs for you. 
