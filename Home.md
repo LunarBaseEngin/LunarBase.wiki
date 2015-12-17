@@ -6,6 +6,6 @@ LunarBase includes a [MMU(Memory Management Unit)](https://github.com/LunarBaseE
 
 Any incoming data is persisted immediately and then LunarBase put it into cache managed by MMU as a hot data. It is reasonable since the latest data will be visited again soon till it is swapped out of the memory by LRU strategy.
 
-For records stored, user queries any property-value pair as a key for those records satisfied. Queries are "payment=300", "payment=300 AND age=25", or something like this. All basic functionalities are maintained by LunarBase. You just insert records and query them as above. Quite simple.
+For records stored, user queries any property-value pair as a key for those records satisfied. Queries are ```"payment=300", "payment=300 AND age=25"```, or something like this. All basic functionalities are maintained by LunarBase. You just insert records and query them as above. Quite simple.
 
 LunarBase knowledge base can be found here: https://github.com/LunarBaseEngin/Application/blob/master/LunarBase%20--%20A%20database%20engin%20for%20managing%20very%20large%20amounts%20of%20data%20--%20EN%20--V0.8.pdf
