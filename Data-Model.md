@@ -2,14 +2,14 @@ WAL: Write a Log first when a write comitted.
 
 records in the following simple formart:
 ```  
-{name=jack, age=30, payment=500, date=20150728}  
-{name=michal, age=25, payment=800, date=20150728}  
-{name=frank, age=25, payment=1200, date=20150729}  
-{name=jackson, age=45, degree=master, address=somewhere, payment=2000}  
+{name=jack, age=30, payment=500, date=20150728, description:"it's ok, i know it."}  
+{name=michale, age=25, payment=800, date=20150728, description:"LunarBase is a powerful database system."}  
+{name=frank, age=25, payment=1200, date=20150729, description:"I'm a honest man."}  
+{name=jackson, age=45, degree=master, address=somewhere, payment=2000, description:"great, it's free!"}  
 ......
 ```
 
-**name, age, payment, date** and all these alike are Properties, programmers need no further work to tell Lunarbase which one is the key explicitly. Any Property with its value is a key, and searchable with equal performance.
+**name, age, payment, date** and all these alike are Properties, programmers need no further work to tell Lunarbase which one is the key explicitly. Any Property followed by ```=``` and the value together is a key, searchable with equal performance. Properties with ```:``` is not searchable, just stored in LunarBase. 
 
 Log system is first of all we implemented, every command user commited is recorded before execute real database operation:  
 ```
