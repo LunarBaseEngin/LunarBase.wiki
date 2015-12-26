@@ -1,4 +1,4 @@
-Real time mode will consumes more memory than normal mode. Since on rt mode, LunarMax tries to load data structure into main memory by its internal ```lmalloc```, a thing quite similar to the Linux default implemented malloc.
+Real time mode consumes more memory than normal mode. Since on rt mode, LunarMax tries to load data structure into main memory by its internal ```lmalloc```, a thing quite similar to the Linux default implemented malloc.
 
 If there are no sufficient memory to use, ```lmalloc``` uses external disk space for data swapping. Of course data in memory is compressed. We have an estimation of memory consumption for you:
 
