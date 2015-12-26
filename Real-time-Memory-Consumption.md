@@ -1,0 +1,1 @@
+ Real time mode will consumes more memory than normal mode. Since on rt mode, LunarMax tries to load data structure into main memory with its internal lmalloc
