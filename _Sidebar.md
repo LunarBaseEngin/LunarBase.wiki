@@ -18,6 +18,8 @@
 
 6 [Real Time Computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis)
 
+6.1 [Real Time Computation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumptions)
+
 7 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
 8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
