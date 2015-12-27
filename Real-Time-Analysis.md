@@ -28,8 +28,10 @@ rt_precision = 3
 rt_threads = 4
 ```
 
-As the comments tell us, ```set rt_mode``` = ```on```, and list all the properties of your database which are need tobe computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
+As the comments tell us, ```set rt_mode``` = ```on```, and list all the properties of your database which are need to be computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
 
 All the properties must in the format of a data type (```string```, ```int```, ```float```) followed by property names. We will support more data types soon.
 
 Leave ```rt_order```, ```rt_order``` and ```rt_threads``` the default values if you do not have special needs. If you have a high performance server equipped with 48 cpu cores, you should increase ```rt_threads``` for a best concurrent real time computation. 
+
+The properties listed in ```rt_analysable``` are quite similar to the primary index of a normal database, but they are different. Primary index will never allow duplicated keys, but ```rt_analysable``` properties can. For instance, you may search all the records that have ```payment=300```, LunarMax returns a records list. But if treat ```payment``` a primary key, only one record belongs to the key ```payment=300```.   
