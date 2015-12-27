@@ -16,7 +16,7 @@
 
 5.2 [Interpreter Pattern: complex query conditions](https://github.com/LunarBaseEngin/Application/wiki/InterpreterPattern)  
 
-6 [Real Time Computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)
+6 [Real Time Computation: LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)
 
 6.1 [Memory Consumption](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
 
