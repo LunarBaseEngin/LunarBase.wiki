@@ -1,7 +1,6 @@
-LunarBase supports real time analysis when its real time mode turned on.
+LunarBase supports real time analysis by LunarMax module, when its real time mode turned on. Close database, set ```rt_mode``` = ```on```, and open database again, LunarMax is running.  
 
-After a database is created, user opens the configure file and find the location where to turn on the real time mode.
-
+After a database is created, user opens the configuration file and find the location where to turn on the real time mode under the ```"real time mode"``` section:  
 ```
 # ---------------- real time mode ------------------------- #
 # rt_analysable is the properties that is for real time     #
@@ -28,7 +27,7 @@ rt_precision = 3
 rt_threads = 4
 ```
 
-As the comments tell us, ```set rt_mode``` = ```on```, and list all the properties of your database which are need to be computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
+As the comments tell us, set ```rt_mode``` = ```on```, and list all the properties of your database which are need to be computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
 
 All the properties must in the format of a data type (```string```, ```int```, ```float```) followed by property names. We will support more data types soon.
 
