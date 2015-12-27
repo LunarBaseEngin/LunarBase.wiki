@@ -1,4 +1,5 @@
-**LunarBase is going to be**：
+**LunarBase is going to be**:  
+
 0.8.1 Beta: Support real time big data processing by LunarMax technology. Now released, Point query and Range query are both supported by LunarMax.
 
 1.0.0 Beta: geo-spatial search, Auto-Sharding, data migration, disaster recovery.
