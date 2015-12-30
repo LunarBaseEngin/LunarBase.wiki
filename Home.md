@@ -8,6 +8,6 @@ Any incoming data is persisted immediately and then LunarBase put it into cache 
 
 For records stored, user queries any property-value pair as a key for those records satisfied. Queries are ```"payment=300", "payment=300 AND age=25"```, or something like this. All basic functionalities are maintained by LunarBase. You just insert records and query them as above. Quite simple.
 
-LunarBase integrates the [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time computation engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for details
+LunarBase integrates the [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time computation engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for details.
 
 LunarBase knowledge base can be found here: https://github.com/LunarBaseEngin/Application/blob/master/LunarBase%20--%20A%20database%20engin%20for%20managing%20very%20large%20amounts%20of%20data%20--%20EN%20--V0.8.pdf
