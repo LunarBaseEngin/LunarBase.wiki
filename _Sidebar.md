@@ -20,7 +20,7 @@
 
 6.1 [Memory Estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
 
-6.1 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
+6.2 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
 7 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
