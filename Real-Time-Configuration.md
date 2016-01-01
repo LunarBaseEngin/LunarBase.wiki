@@ -1,6 +1,6 @@
-Before creating the database, you should edit the creation.conf file for the properties you need in real time analysis.
+Before creating the database, you should edit the ```creation.conf``` file for the properties you need in real time analysis.
 
- 
+``` 
 # ---------------- real time mode ------------------------- #
 # rt_analysable is the properties that is for real time     #
 # searching, calculation, grouping and anything in          #
@@ -24,3 +24,4 @@ rt_precision = 3
 # One property with one thread gives the best performance.
 
 rt_threads = 4
+```
