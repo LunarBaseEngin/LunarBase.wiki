@@ -22,6 +22,8 @@
 
 6.2 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
+6.3 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safty)
+ 
 7 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
 
 8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
