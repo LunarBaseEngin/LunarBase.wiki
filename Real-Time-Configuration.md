@@ -1,0 +1,26 @@
+Before creating the database, you should edit the creation.conf file for the properties you need in real time analysis.
+
+ 
+# ---------------- real time mode ------------------------- #
+# rt_analysable is the properties that is for real time     #
+# searching, calculation, grouping and anything in          #
+# data analytics.                                           #
+# Must in format: data_type:property_name,...               #
+# rt_mode can be on or off. if it is off,                   #
+# rt_analysable and rt_threads will be disabled.            #
+# --------------------------------------------------------- #
+
+rt_mode = on
+rt_analysable = string:name, int:payment, int:age, string:product
+# order of how index building.
+rt_order = 7
+
+# for float data: 0 for integer, 1 for 0.1, 2 for 0.01, 3 for 0.001, and so on.
+rt_precision = 3
+
+# threads for real time computation.
+# Concerning performance, rt_threads+ internal_cache_concurrent_level
+# will never exceeds the threads that OS can provide.
+# One property with one thread gives the best performance.
+
+rt_threads = 4
