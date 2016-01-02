@@ -13,7 +13,9 @@
 3.2 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
 3.3 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
- 
+
+3.4 [One Big Memory VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster ) 
+
 4 [create a database](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
 
 5 [insert records](https://github.com/LunarBaseEngin/Application/wiki/Insert)
