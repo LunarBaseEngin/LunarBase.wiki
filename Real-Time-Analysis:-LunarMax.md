@@ -9,3 +9,5 @@ LunarMax is the real time model integrated in LunarBase that provides extremely 
 [memory consumption estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
 
 [data safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
+
+[One Big Memory VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)
