@@ -1,36 +1,11 @@
-LunarBase supports real time analysis by LunarMax module, when its real time mode turned on. Close database, set ```rt_mode``` = ```on```, and open database again, LunarMax is running.  
+Real time computation is becoming imperative in this big data era. For analyzing big throughput data stream, people want a quick result, not a tedious weekly waiting as what database system did in old days. 
 
-After a database is created, user opens the configuration file and find the location where to turn on the real time mode under the ```"real time mode"``` section:  
-```
-# ---------------- real time mode ------------------------- #
-# rt_analysable is the properties that is for real time     #
-# searching, calculation, grouping and anything in          #
-# data analytics.                                           #
-# Must in format: data_type:property_name,...               #
-# rt_mode can be on or off. if it is off,                   #
-# rt_analysable and rt_threads will be disabled.            #
-# --------------------------------------------------------- #
+The computer hardware development empowers the ability of real time computation. Memory price keeps dropping. Now in a small size data center, server has 32GB memory is very common, and that gives us big room to design efficient in-memory data structure to perform real-time analysis.
+  
+LunarMax is the real time model integrated in LunarBase that provides extremely quick calculation for any of your data. We talk about it in the following secters:
 
-rt_mode = on
-rt_analysable = string:name, int:payment, int:age, string:product
-# order of how index building.
-rt_order = 7
+configuration
 
-# for float data: 0 for integer, 1 for 0.1, 2 for 0.01, 3 for 0.001, and so on.
-rt_precision = 3
+memory consumption estimation
 
-# threads for real time computation.
-# Concerning performance, rt_threads+ internal_cache_concurrent_level
-# will never exceeds the threads that OS can provide.
-# One property with one thread gives the best performance.
-
-rt_threads = 4
-```
-
-As the comments tell us, set ```rt_mode``` = ```on```, and list all the properties of your database which are need to be computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
-
-All the properties must in the format of a data type (```string```, ```int```, ```float```) followed by property names. We will support more data types soon.
-
-Leave ```rt_order```, ```rt_order``` and ```rt_threads``` the default values if you do not have special needs. If you have a high performance server equipped with 48 cpu cores, you should increase ```rt_threads``` for a best concurrent real time computation. 
-
-The properties listed in ```rt_analysable``` are quite similar to the primary index of a normal database, but they are different. Primary index will never allow duplicated keys, but ```rt_analysable``` properties can. For instance, you may search all the records that have ```payment=300```, LunarMax returns a records list. But if treat ```payment``` a primary key, only one record belongs to the key ```payment=300```.   
+data safety
