@@ -4,8 +4,8 @@ The computer hardware development empowers the ability of real time computation.
   
 LunarMax is the real time model integrated in LunarBase that provides extremely quick calculation for any of your data. We talk about it in the following secters:
 
-configuration
+[Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
-memory consumption estimation
+[memory consumption estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
 
-data safety
+[data safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
