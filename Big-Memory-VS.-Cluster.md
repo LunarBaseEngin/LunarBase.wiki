@@ -1,6 +1,6 @@
 Big Memory VS. Cluster
 
-Some architectures suggests we cluster a bunch of cheap machines to act like a super powerful server. Well here is the challenge: more machine needs more engineers to maintain, more power consumption, more space to store, more management software cost(even free, you need customize, then it is a cost of ownership).
+Some architectures suggest we cluster a bunch of cheap machines to act like a super powerful server. Well here is the challenge: more machine needs more engineers to maintain, more power consumption, more space to store, more management software cost(even free, you need customize, then it is a cost of ownership).
 
 Your save the money by cutting the budget of machines, but pay much more in other places, even the price of time!
 
