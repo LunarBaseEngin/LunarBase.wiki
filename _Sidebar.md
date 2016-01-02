@@ -16,6 +16,8 @@
 
 3.4 [One Big Memory VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster ) 
 
+3.5 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster ) 
+
 4 [create a database](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
 
 5 [insert records](https://github.com/LunarBaseEngin/Application/wiki/Insert)
