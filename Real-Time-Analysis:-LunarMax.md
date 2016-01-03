@@ -1,4 +1,4 @@
-Real time computation is becoming imperative in this big data era. For analyzing big throughput data stream, people want a quick result, not a tedious weekly waiting as what database system did in old days. 
+Real time computation is becoming imperative in this big data era. For analyzing big throughput data stream, people want a quick result, not a tedious weekly waiting as what out-dated database systems do in old ways. 
 
 The computer hardware development empowers the ability of real time computation. Memory price keeps dropping. Now in a small size data center, server has 32GB memory is very common, and that gives us big room to design efficient in-memory data structure to perform real-time analysis.
   
