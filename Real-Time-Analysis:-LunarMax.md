@@ -12,6 +12,6 @@ We talk about it in the following sectors, see how LunarMax greatly accelerate y
 
 [data safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
 
-[One Big Memory VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)
+[HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)
 
 High Availability
