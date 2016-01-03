@@ -4,4 +4,4 @@ Some popular big cache solutions dump memory data every, say, 5 minutes, and rel
 
 LunarMax takes the advantage of fast sequence flush of spin-disk. Any records come, they will first of all be flushed to the external disk, and then their properties and values will be extracted and mapped to LunarMax in-memory data structure for real time analysis. 
 
-Multiple properties are computed concurrently, user may specify how many threads will work for your job. It is quite powerful than any simple k-v cache(some one call k-v cache a k-v database).
+Multiple properties are computed concurrently, user may specify how many threads will work for your job. It is quite powerful than any simple k-v cache(some one calls k-v cache a k-v database).
