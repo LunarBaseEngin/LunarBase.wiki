@@ -8,10 +8,10 @@ We talk about it in the following sectors, see how LunarMax greatly accelerate y
 
 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
-[memory consumption estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
+[Memory consumption estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
 
-[data safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
+[Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
 
-[HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)
+[High End Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)
 
 High Availability
