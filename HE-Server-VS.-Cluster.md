@@ -1,4 +1,4 @@
-High End Sever VS. Cluster of cheap ones
+High End Server VS. Cluster of cheap ones
 
 Some architectures suggest we cluster a bunch of cheap machines to act like a super powerful server. Well here is the challenge: more machines need more engineers to maintain, more power consumption, more space to store, more management software cost(even free, you need customize, then it is a cost of ownership).
 
