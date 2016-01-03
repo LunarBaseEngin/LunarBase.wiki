@@ -1,4 +1,4 @@
-LunarMax is not a memory-based database, it has data persistent on external storage. Then rest assured, your data is safe even an electricity failure occurs at your data center.
+LunarMax is not an in-memory database, it has data persistent on external storage. Then rest assured, your data is safe even an electricity failure occurs at your data center.
 
 Some popular big cache solutions dump memory data every, say, 5 minutes, and reload all into the memory when restart. But this methodology is a big waste for disk space, and not efficient for system resources. When dumping GB memory data to disk, the server will crazy busy and stop responding any request. Bad experience.
 
