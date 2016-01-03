@@ -14,7 +14,7 @@
 
 3.3 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
 
-3.4 [One Big Memory VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster ) 
+3.4 [HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster) 
 
 3.5 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster ) 
 
