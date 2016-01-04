@@ -1,7 +1,5 @@
-1 [home](https://github.com/LunarBaseEngin/Application/wiki)
-
-1.1 [summary](https://github.com/LunarBaseEngin/Application/wiki/Summary)
-
+1 [home](https://github.com/LunarBaseEngin/Application/wiki)  
+1.1 [summary](https://github.com/LunarBaseEngin/Application/wiki/Summary)  
 1.2 [System Preparation](https://github.com/LunarBaseEngin/Application/wiki/System-Preparation)
 
 2 [data model](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)
