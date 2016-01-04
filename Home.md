@@ -1,6 +1,6 @@
 Welcome to the LunarBase Engin Application wiki!
 
-LunarBase engine targets to a document-oriented and [real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) enabled database engine, managing 2 billions records for one db instance, where each record has a size limitation to 32k bytes. By simple calculation, 64 TB data for one db can be stored and queried via LunarBase.
+LunarBase engine targets to a document-oriented and [real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) enabled database engine, managing 2 billions records for one db instance, where each record has a size limitation up to 32k bytes. By simple calculation, 64 TB data for one db can be stored and queried via LunarBase.
 
 LunarBase includes a [MMU(Memory Management Unit)](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU), administrators are enabled to configure a big direct memory to cache hot data for quick access. In addition, LunarMMU generates no memory fragments after billions of allocation/free operations. This feature makes LunarBase your best choice for your forever-online business.
 
