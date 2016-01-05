@@ -11,7 +11,9 @@ records in the following simple formart:
 
 **name, age, payment, date** and all these alike are Properties, programmers need no further work to tell Lunarbase which one is the key explicitly. Any Property followed by ```=``` and the value together is a key, searchable with equal performance. Properties with ```:``` is not searchable, just stored in LunarBase. 
 
-Log system is first of all we implemented, every command user commited is recorded before execute real database operation:  
+Records has a weak size limitation up to 32KB. User can commit records bigger than 32KB, but the performance is not as good as records with length less than 32kb.
+
+Log system is first of all we implemented, every command user commits is recorded before execute real database operation:  
 ```
 **succeed**@ insert: {name=jack, age=30, payment=500, date=20150728};  
 **succeed**@ insert: {name=michal, age=25, payment=800, date=20150728};  
