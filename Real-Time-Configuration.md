@@ -8,7 +8,7 @@ Even in run-time, if you want some properties to be loaded for analysis, then cl
 ```
 # ---------------- real time mode ------------------------- #
 # rt_analysable is the properties that is for real time     #
-# searching, calculation, grouping and anything in          #
+# searching, calculation, grouping or anything else in      #
 # data analytics.                                           #
 # Must in format: data_type:property_name,...               #
 # rt_mode can be on or off. if it is off,                   #
