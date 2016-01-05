@@ -1,6 +1,6 @@
 Before creating the database, you should edit the ```creation.conf``` file for the properties you need in real time analysis.
 
-Or after a database is created, user opens the configuration file and find the location where to turn on the real time mode under the ```"real time mode"``` section.   
+Or after a database is created, open the configuration file and find the location where to turn on the real time mode under the ```"real time mode"``` section.   
 
 Even in run-time, if you want some properties to be loaded for analysis, then close the database, set ```rt_mode``` = ```on```, add new properties in the field ```rt_analysable```, and open database again, LunarMax is running. 
 
