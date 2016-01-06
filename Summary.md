@@ -4,6 +4,8 @@ It is:
 
 with a persistent DB storage;
 
+with LunarMax, an engine managing an in-memory file system for real-time computation;
+
 with a self-contained big cache system, enabled concurrency, high throughput capability;
 
 Free scalable, document-oriented without predefined schema, as all NoSQL database designed for;stem
