@@ -4,7 +4,7 @@ To perform range query, user must turn on LunarMax real-time module. Consult [Lu
 
 ``` 
 /*  
- * Step1: then construct a new range query   
+ * Step 1: construct a new range query   
  */   
 
 QueryRange sq = new QueryRange("age", 25, 38);
@@ -19,7 +19,7 @@ The first dimension is the values of all ```"age"```, while the second dimension
 
 ```
 /*
- * Step2: we have a result ids, which is 2 dimension:
+ * Step 2: we have a result ids, which is 2 dimension:
  * result_ids1[0]: all the ages between 25 to 38
  * result_ids1[1]: all the records that match
  */
