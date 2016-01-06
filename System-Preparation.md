@@ -14,10 +14,10 @@ lunarbase_engin_build_20151118_v0.8.jar
  */  
 libLinux_X86_64_IOL0_LLHT.so   
 
-/* memory management unit, for memory allocation and free. */  
+/* LunarMax, including a memory management unit and a in-memory file system. */  
 libLunar_X86_64_MMU.so  
 
-/* Java wrapper of MMU, for easy use in java enviroment. */  
+/* Java wrapper of MMU, for easy use in java environment. */  
 lunar_mmu_build_20151102.jar   
 
 /* 
