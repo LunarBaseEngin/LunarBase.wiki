@@ -15,7 +15,7 @@
 
 5 [insert records](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
-6 [query](https://github.com/LunarBaseEngin/Application/wiki/Query)  
+6 [Point Query](https://github.com/LunarBaseEngin/Application/wiki/Query)  
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)  
 6.2 [Interpreter Pattern: complex query conditions](https://github.com/LunarBaseEngin/Application/wiki/InterpreterPattern)  
 
