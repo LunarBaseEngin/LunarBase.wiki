@@ -4,7 +4,7 @@
 
 1.0.0 Beta: geo-spatial search, Auto-Sharding, data migration, disaster recovery.
 
-2.0.0 Alpha: LunarBase Server: running as an independent server, programmers operate LunarBase via a client driver (java driver), simple SQL language support, Interpreter for complex math formular in analysis.
+2.0.0 Alpha: Open source of the java part, LunarBase Server: running as an independent server, programmers operate LunarBase via a client driver (java driver), simple SQL language support, Interpreter for complex math formular in analysis.
 
 3.0.0 Alpha: LunarBase cluster, nodes management, automatic backup, migration, load balance, disaster recovery among nodes, HA monitor, Cloud Platform based on LunarBase.
 
