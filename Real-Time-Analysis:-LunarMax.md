@@ -8,7 +8,7 @@ We talk about it in the following sectors, see how LunarMax greatly accelerate y
 
 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
 
-[Memory consumption estimation](https://github.com/LunarBaseEngin/Application/wiki/Real-time-Memory-Consumption)
+[In-Memory File System: Memory estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)
 
 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
 
