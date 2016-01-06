@@ -2,17 +2,17 @@ We publish LunarBase as a doc-oriented NoSQL database, not merely a key-value st
 
 It is:
 
-with a persistent DB storage;
+with a persistent data storage;
 
 with LunarMax, an engine managing an in-memory file system for real-time computation;
 
 with a self-contained big cache system, enabled concurrency, high throughput capability;
 
-Free scalable, document-oriented without predefined schema, as all NoSQL database designed for;stem
+Free scalable, document-oriented without predefined schema, as all NoSQL database designed for;  
 
-Benefit from the principle of NoSQL database, LunarBase has extremely fast retrieval speed, within 20-ms response time for a normal X86 server;
+LunarBase has extremely fast retrieval speed, within 20-ms response time for a normal X86 server;
 
-for multiple purpose. One DB for both data storage and search, and even full text engin with simple word parsing plugins;
+for multiple purpose. One DB for both data storage and search, and even full text engine with simple word parsing plugins;
 
 A single node supports:
 
