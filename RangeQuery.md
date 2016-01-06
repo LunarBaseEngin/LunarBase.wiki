@@ -1,5 +1,6 @@
 Another kind of common query is range query. We want to know all our users that aging from 25 to 40, than we construct a ```QueryRange``` object, send it to ```DBTaskCenter```, and get the results.
  
+To perform range query, user must turn on LunarMax real-time module. Consult [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) for how to do it in detail.  
 
 ``` 
 /*  
