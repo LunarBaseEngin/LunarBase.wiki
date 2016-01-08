@@ -4,9 +4,9 @@ It is an interpreter pattern that we need.  The following example is an query wi
   
 ```
 /*
- * Step1: then construct a batch of queries,  
+ * Step1: construct a batch of queries,  
  * each of them returns an array of records ids for quick processing,   
- * as we know that fetch the whole long records are time consuming.  
+ * as we know that fetching the whole long records are time consuming.  
  *   
  * It is executed multi-threaded.    
  */  
