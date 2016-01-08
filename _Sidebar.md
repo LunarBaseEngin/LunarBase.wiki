@@ -19,12 +19,12 @@
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)  
 6.2 [Interpreter Pattern: complex query conditions](https://github.com/LunarBaseEngin/Application/wiki/InterpreterPattern)  
 
-7 [Range Query](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)
+7 [Range Query](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)  
 
-8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
-8.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)  
+8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
+8.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
 
-9 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption) 
+9 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
 10 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
