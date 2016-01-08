@@ -1,6 +1,6 @@
 For any server-end middle ware, stability is the most important thing. A well designed memory management system can significantly reduce the memory fragments, fasten the alloc/free speed. You really do not want your application alloc a block of memory every time from a busy OS, since it will leads to a failure allocation, proved to be fatal for any application. LunarMMU is designed for such purpose:
 
-1) constant time of alloc and free  
+1) almost constant time of alloc and free  
 2) has an upper bound of memory consumption  
 3) produces no memory fragments, even after billions of alloc/free  
 
