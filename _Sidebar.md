@@ -21,9 +21,10 @@
 
 7 [Range Query](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)
 
-8 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)
+8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
+8.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)  
 
-9 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)
+9 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption) 
 
 10 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
