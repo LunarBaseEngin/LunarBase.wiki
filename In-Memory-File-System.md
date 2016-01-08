@@ -10,4 +10,4 @@ one property, e.g. int:payment, and each record has size limitation up to 32 KB:
 ...
 ```
 
-More properties definitely needs more memory space, but linearly. You shall prepare a server with 100GB memory if you will have billions of records to compute in real time.
+More properties definitely needs more memory space, but linearly. You shall prepare a server with 100GB memory if you will have billions of records to process in real time.
