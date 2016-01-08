@@ -1,4 +1,4 @@
-Records may coming from a network channel or a local invocation. LunarBase pack records into an internal object ```IncommingRecords(records_array)```, and sent it to task center. Then default executor recognize this object and just save them to storage. Task center returns failure records, programmer must handle it himself. 
+Records may coming from a network channel or a local invocation. LunarBase packs records into an internal object ```IncommingRecords(records_array)```, and send it to task center. Then default executor recognize this object and just save them to storage. Task center returns failure records, programmer must handle it himself. 
 
 ```
 String db_root = "/home/feiben/DBTest/SeventhDB";  
