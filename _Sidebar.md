@@ -21,13 +21,19 @@
 
 7 [Range Query](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)  
 
-8 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
-8.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
+8 [Delete]()  
+  
+9 [Update]()  
 
-9 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
+10 [Transaction]()
 
-10 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
+11 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
+11.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
 
-11 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
+12 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
-12 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
+13 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
+
+14 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
+
+15 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
