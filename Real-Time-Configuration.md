@@ -31,7 +31,7 @@ rt_precision = 3
 rt_threads = 4
 ```
 
-As the comments tell us, set ```rt_mode``` = ```on```, and list all the properties of your database which are need to be computed in real time: ```rt_analysable = string:name, int:payment, int:age, string:product```.
+As the comments tell us, set ```rt_mode``` = ```on```, and list all the properties of your database which are needed to be computed in real time. In this example, they are ```name, payment, age, product```: ```rt_analysable = string:name, int:payment, int:age, string:product```.
 
 All the properties must in the format of a data type (```string```, ```int```, ```float```) followed by property names. We will support more data types soon.
 
