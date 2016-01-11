@@ -1,5 +1,5 @@
 1.Q: Is LunarBase a memory database engine? Will my data lost if power lost?  
-A: _No, LunarBase is not a memory-only database. All your records coming will be flushed into hard disk. So rest assured your data is safe with LunarBase._  
+```A: _No, LunarBase is not a memory-only database. All your records coming will be flushed into hard disk. So rest assured your data is safe with LunarBase._ ``` 
 
 2.Q: What is real time mode?  
 A: _In old days, data are stored in hard disk, because it is cheap. And in that time, data throughput is not as big as what is today. A query or analysis may takes seconds, minutes, even hours to finish.  
