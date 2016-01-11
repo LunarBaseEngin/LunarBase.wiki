@@ -1,4 +1,4 @@
-In order to delete a record, user must know its internal record id. That id can be queried via ```getID``` function exposed by ```Record32KBytes``` object.  
+In order to delete a record, user must know its internal record id. That id can be queried via ```getID()``` function exposed by ```Record32KBytes``` object.  
 
 ```
 /*  
