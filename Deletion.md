@@ -9,7 +9,7 @@ In order to delete a record, user must know its internal record id. That id can 
  LFuture<Boolean> succeed = tc.dispatch(del_task);  		
 ```
 
-Then we check if it is deleted correctly:  
+Then we check if it has been deleted correctly:  
 ```
 /*  
  * Step 3: check if succeed.  
@@ -19,6 +19,7 @@ Then we check if it is deleted correctly:
     QueryLatestN after_delete = new QueryLatestN(10);  
     LFuture<ArrayList<Record32KBytes>> recs_after_delete = tc.dispatch(after_delete);  
     for(int i=0;i<recs_after_delete.get().size();i++)  
-        System.out.println(recs_after_delete.get().get(i).getID() + ":" + recs_after_delete.get().get(i).recData());  		
+        System.out.println(recs_after_delete.get().get(i).getID() 
+                           + ":" + recs_after_delete.get().get(i).recData());  		
   }  
 ``` 
