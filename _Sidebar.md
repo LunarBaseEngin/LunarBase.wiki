@@ -21,7 +21,7 @@
 
 7 [Range Query](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)  
 
-8 [Delete]()  
+8 [Delete](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
   
 9 [Update]()  
 
