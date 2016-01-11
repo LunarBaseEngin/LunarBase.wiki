@@ -37,3 +37,5 @@
 14 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
 
 15 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
+
+16 [FAQ](https://github.com/LunarBaseEngin/Application/wiki/FAQ)
