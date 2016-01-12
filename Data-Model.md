@@ -3,7 +3,7 @@ WAL: Write a Log first when a write comitted.
 records in the following simple formart:
 ```  
 {name=jack, age=30, payment=500, date=20150728, description:"it's ok, i know it."}  
-{name=michale, age=25, payment=800, date=20150728, description:"LunarBase is a powerful database system."}  
+{name=michael, age=25, payment=800, date=20150728, description:"LunarBase is a powerful database system."}  
 {name=frank, age=25, payment=1200, date=20150729, description:"I'm a honest man."}  
 {name=jackson, age=45, degree=master, address=somewhere, payment=2000, description:"great, it's free!"}  
 ......
@@ -15,9 +15,9 @@ Records has a weak size limitation up to 32KB. User can commit records bigger th
 
 Log system is first of all we implemented, every command user commits is recorded before execute real database operation:  
 ```
-**succeed**@ insert: {name=jack, age=30, payment=500, date=20150728};  
-**succeed**@ insert: {name=michal, age=25, payment=800, date=20150728};  
-**succeed**@ insert: {name=jackson, age=45, degree=master, address=somewhere, payment=2000};  
+**succeed**@ insert: {name=jack, age=30, payment=500, date=20150728, description:"it's ok, i know it."};  
+**succeed**@ insert: {name=michael, age=25, payment=800, date=20150728, description:"LunarBase is a powerful database system."};  
+**succeed**@ insert: {name=jackson, age=45, degree=master, address=somewhere, payment=2000, description:"great, it's free!"};  
 ```
 
 **Schema Free**, all properties is added on demand. As what the example illustrates, name, age, payment, date appears when new records inserted. In future, the comming data may includes new properties like address, school, LunarBase recognizes these, and stores them automatically:  
