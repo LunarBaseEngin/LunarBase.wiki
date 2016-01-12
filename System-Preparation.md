@@ -1,4 +1,10 @@
-As of now, LunarBase only runs on X86+Linux platform. There are five files the engine includes:  
+As of now, LunarBase only runs on X86+Linux platform.  The minimum system should be:
+X86 platform;  
+4GB memory;    
+4 cores of CPU;  
+64-bit Linux;   
+
+There are five files the engine includes:  
 
 ``` 
 /* 
