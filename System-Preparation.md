@@ -1,9 +1,9 @@
 As of now, LunarBase only runs on X86+Linux platform.  The minimum system should be:    
- _1. X86 platform; _    
- _2. 4GB memory; _  
- _3. 4 cores of CPU; _  
- _4. 64-bit Linux; _  
- _5. JVM 1.8 or later; _  
+ 1. X86 platform;   
+ 2. 4GB memory;  
+ 3. 4 cores of CPU;  
+ 4. 64-bit Linux;  
+ 5. JVM 1.8 or later;  
   
 There are five files the engine includes:  
 
