@@ -3,7 +3,7 @@
 1.2 [System Preparation](https://github.com/LunarBaseEngin/Application/wiki/System-Preparation)
 
 2 [Data Model And Process](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)  
-2.1 [Why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cahce)  
+2.1 [Why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache)  
 2.2 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
 2.3 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
 
