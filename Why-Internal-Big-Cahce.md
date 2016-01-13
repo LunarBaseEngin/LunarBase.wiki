@@ -9,12 +9,12 @@ and add it to cache for future use;
 
 This pattern solves the problem of performance, but transfer the cost of design and maintenance to the applications. Two major problems are:
 ```
-How the cache knows the underlying data in storage is changed by other threads?  
+1. How the cache knows the underlying data in storage is changed by other threads?  
 ```
 One solution is to set an expire time, say 30 seconds. But apparently it is not agile and is a resource wast for a high frequency cache update.  
 
 ```
-Data consistency.  
+2. Data consistency.  
 ```  
 It is tricky. On the application level, data come to db in one order, while may in a reverse order they come to cache. Application programmers have to leverage some mechanism, say blocking message queue, to keep the order consistent, therefor the data will be consistent.  
 
