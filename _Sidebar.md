@@ -4,6 +4,8 @@
 
 2 [Data Model And Process](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)  
 2.1 [Why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cahce)  
+2.2 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
+2.3 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
 
 3 [Real Time Computation: LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)  
 3.1 [In-Memory File System: Memory Estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)  
@@ -26,17 +28,14 @@
   
 9 [Update]()  
 
-10 [Transaction]()
+10 [Transaction]() 
 
-11 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
-11.1 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
+11 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
-12 [Power Consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
+12 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
-13 [Storage: Lunar Virtual File System](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
+13 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
 
-14 [Getting Started](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
+14 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
 
-15 [Roadmap of LunarBase future](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
-
-16 [FAQ](https://github.com/LunarBaseEngin/Application/wiki/FAQ)
+15 [FAQ](https://github.com/LunarBaseEngin/Application/wiki/FAQ)
