@@ -8,7 +8,7 @@ full_index_mode = off
 rt_mode = on
 ```
 
-If both of them are turned off, LunarBase becomes transaction log. In this case, you can only query records by their ids. Logs are under the folder ```db_path/records```, under where there are segment files storing all the records you have inserted. All the segment files are named with suffix of increasing numbers:
+If both of them are turned off, LunarBase becomes a transaction logger. In this case, you can only query records by their ids. Logs are located under the folder ```db_path/records```, where there are segment files storing all the records you have inserted. All the segment files are named with suffix of increasing numbers:
 ```
 record.store.0  
 record.store.1
@@ -30,4 +30,4 @@ In this case, the file length is ```1<<28 = 256 Mega bytes```.
 # ----------------------------- #
 ``` 
 
-Edit it to be a correct value before you call creating a database. Make sure the size is less than 2GB (31 for bite length), any bigger number will never take effective, LunarBase will restrict it under 2GB. 
+Edit it to be a proper value before you [create a database](https://github.com/LunarBaseEngin/Application/wiki/Create-database). Make sure the size is less than 2GB (31 for bite length), any bigger number will never take effective, LunarBase will restrict it under 2GB. The default 28(256M) works for many cases.
