@@ -5,7 +5,7 @@ Following the examples to get started. Runnable java examples are under the fold
  
 **## Case 0 CreateDB:  **
 ```
- String creation_conf = "/home/feiben/EclipseWorkspace/LunarBaseTutorial/creation.conf";  
+ String creation_conf = "/home/feiben/EclipseWorkspace/LunarBaseApplication/creation.conf";  
  LunarDB.getInstance().createDB(creation_conf);  
  LunarDB.getInstance().closeDB();  
 ```
