@@ -10,8 +10,8 @@ Following the examples to get started. Runnable java examples are under the fold
  LunarDB.getInstance().closeDB();  
 ```
 
-Where within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
-and the name is ```SeventhDB```.
+Change the path of file to where your creation.conf located. Within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
+and the name is ```RTSeventhDB```.
 ``` 
 # ----------------#  
 # Global settings #  
@@ -19,14 +19,14 @@ and the name is ```SeventhDB```.
 
 root_path=/home/feiben/DBTest/  
 
-database_name = SeventhDB  
+database_name = RTSeventhDB  
 ```
 
-So the db root is ```/home/feiben/DBTest/SeventhDB```. The DBTaskCenter knowns from where to create the engine instance:
+So the db root is ```/home/feiben/DBTest/RTSeventhDB```, from where the DBTaskCenter knows to create the engine instance:
  
 **## Case 1 Insert records and query: ** 
 ```
-String db_root = "/home/feiben/DBTest/SeventhDB";  
+String db_root = "/home/feiben/DBTest/RTSeventhDB";  
 DBTaskCenter tc = new DBTaskCenter(db_root);  
 ```
 
