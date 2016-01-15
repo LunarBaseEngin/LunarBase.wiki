@@ -10,7 +10,7 @@ Following the examples to get started. Runnable java examples are under the fold
  LunarDB.getInstance().closeDB();  
 ```
 
-Change the path of file to where your creation.conf located. Within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
+Change the path of file to where your ```creation.conf``` located. Within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
 and the name is ```RTSeventhDB```.
 ``` 
 # ----------------#  
