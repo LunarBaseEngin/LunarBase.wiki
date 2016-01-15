@@ -1,4 +1,4 @@
-1 [**home**](https://github.com/LunarBaseEngin/Application/wiki)  
+1 [**Home**](https://github.com/LunarBaseEngin/Application/wiki)  
 1.1 [summary](https://github.com/LunarBaseEngin/Application/wiki/Summary)  
 1.2 [System Preparation](https://github.com/LunarBaseEngin/Application/wiki/System-Preparation)
 
@@ -15,9 +15,9 @@
 3.4 [HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)  
 3.5 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)  
 
-4 [**create a database**](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
+4 [**Create a database**](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
 
-5 [**insert records**](https://github.com/LunarBaseEngin/Application/wiki/Insert)
+5 [**Insert records**](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
 6 [**Point Query**](https://github.com/LunarBaseEngin/Application/wiki/Query)  
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)  
