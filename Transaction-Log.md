@@ -15,7 +15,7 @@ record.store.1
 ...
 ```
 
-Each of them has the same file size, which is specified by a variable ```records_table_file_bit_len``` in creation.conf:
+Each of them has the same file size, which is specified by a variable ```records_table_file_bit_len``` in [creation.conf](https://github.com/LunarBaseEngin/Application/blob/master/creation.conf):
 
 ```
 records_table_file_bit_len = 28
