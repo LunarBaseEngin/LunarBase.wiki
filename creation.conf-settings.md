@@ -56,3 +56,66 @@ ultimate_socket_concurrent_connections = 1000
 ```
 
 ```
+# ---------------- real time mode ------------------------- #
+# rt_analysable is the properties that is for real time     #
+# searching, calculation, grouping or anything else in      #
+# data analytics.                                           #
+# Must in format: data_type:property_name,...               #
+# rt_mode can be on or off. if it is off,                   #
+# rt_analysable and rt_threads will be disabled.            #
+# --------------------------------------------------------- #
+
+# full_index_mode will be officially supported  since version 1.0.
+full_index_mode = off
+
+rt_mode = on
+rt_analysable = string:name, int:payment, int:age, string:product
+# order of how index building.
+rt_order = 7
+
+# for float data: 0 for integer, 1 for 0.1, 2 for 0.01, 3 for 0.001, and so on.
+rt_precision = 3
+
+# threads for real time computation.
+# Concerning performance, rt_threads+ internal_cache_concurrent_level
+# will never exceeds the threads that OS can provide.
+# One property with one thread gives the best performance.
+
+rt_threads = 4
+```
+
+```
+# ------------------------------#
+# unchangable after creating    #
+# ----------------------------- #
+
+# -------------------- storage --------------------#
+# -lunarDB uses these parameters as left offset:   #
+# -1 << $number .				   #
+# -e.g. if mani_file_bit_len = 18,                 #
+# -the memeory consumption then is 1 << 18 = 256K, #
+# -db rebuild is required if one need changes of   #
+# -any storage specifications take effective       #
+# -immediatly                                      #
+# ------------------------------------------------ #
+
+mani_file_bit_len = 18
+
+records_table_file_bit_len = 28
+
+# -------------------- file system level ----------#
+# Maximum block level controlls the size of blocks #
+# of Lunar virtual file system.			   #
+# -level 0: block size = 64 bit,                   #
+# -level 1: block size = 512 bit,                  #
+# -level 2: block size = 4K bit,                   #
+# -level 3: block size = 32K bit,                  #
+# Maximum level 2 serves well for most of the 	   #
+# applications with lunardb as their infrastructure#
+# ------------------------------------------------ #
+block_ultimate_level = 2  
+
+# --------------------------------- #
+# End unchangable after creating    #
+# --------------------------------- #
+```
