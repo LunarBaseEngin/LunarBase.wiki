@@ -16,7 +16,8 @@
 3.4 [HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)  
 3.5 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)  
 
-4 [**Create a database**](https://github.com/LunarBaseEngin/Application/wiki/Create-database)
+4 [**Create a database**](https://github.com/LunarBaseEngin/Application/wiki/Create-database)  
+4.1 [creation.conf settings](https://github.com/LunarBaseEngin/Application/wiki/creation.conf-settings)  
 
 5 [**Insert records**](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
