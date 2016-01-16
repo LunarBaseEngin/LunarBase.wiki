@@ -28,9 +28,9 @@
 
 8 [**Delete**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
  
-9 [**Transaction**]() 
-9.1 [MVCC in LunarBase]() 
-9.2 [**Update**]()  
+9 [**Transaction**]()  
+9.1 [MVCC in LunarBase]()  
+9.2 [Update]()  
 
 10 [**Power Consumption**](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
