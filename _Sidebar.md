@@ -27,18 +27,17 @@
 7 [**Range Query**](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)  
 
 8 [**Delete**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
-  
-9 [**Update**]()  
+ 
+9 [**Transaction**]() 
+9.1 [MVCC in LunarBase]() 
+9.2 [**Update**]()  
 
-10 [**Transaction**]() 
-10.1 [MVCC in LunarBase]() 
+10 [**Power Consumption**](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
-11 [**Power Consumption**](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
+11 [**Storage: Lunar Virtual File System**](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
-12 [**Storage: Lunar Virtual File System**](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
+12 [**Getting Started**](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
 
-13 [**Getting Started**](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
+13 [**Roadmap of LunarBase future**](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
 
-14 [**Roadmap of LunarBase future**](https://github.com/LunarBaseEngin/Application/wiki/Roadmap-of-LunarBase-future)
-
-15 [**FAQ**](https://github.com/LunarBaseEngin/Application/wiki/FAQ)
+14 [**FAQ**](https://github.com/LunarBaseEngin/Application/wiki/FAQ)
