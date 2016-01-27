@@ -1,4 +1,4 @@
-Two variables decide how LunarBase runs. Before creation or in run time, use is enabled to turn on or off the two switches:  
+Two variables decide how LunarBase runs. Before creation or in run time, user is enabled to turn on or off the two switches:  
 
 As a transaction Logger, which is an append-only and transactional data recorder. User still can fetch records by internal hidden monotonic increasing ids, but for other search conditions, a logger will not support. The sequential write to spin-driver is faster than to solid state driver:  
 ```
