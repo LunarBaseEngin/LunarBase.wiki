@@ -31,12 +31,13 @@
 
 8 [**Delete**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
  
-9 [**ACID**]()  
+9 [**ACID by L-Transaction**]()  
 9.1 [Eventual consistency]()  
 9.2 [Update]()  
-9.3 [L-Transaction]()  
-9.4 [MVCC in LunarBase]()  
-9.5 [Easy JOIN: kill materialized view]()  
+9.3 [MVCC in LunarBase]()  
+9.4 [Easy JOIN: kill materialized view]()  
+9.5 [L-Transaction: kill "pain in coding"]()  
+
 
 10 [**Power Consumption**](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
 
