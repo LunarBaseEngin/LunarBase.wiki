@@ -15,9 +15,11 @@ It is an interpreter pattern that we need.  The following example is an query wi
   * the query is a combination of multiple conditions:  
   * select where age=36 AND payment=600 AND name=Rafael8  
   */  
- QuerySimpleIDs sq1 = new QuerySimpleIDs("age", "36", 0);  
- QuerySimpleIDs sq2 = new QuerySimpleIDs("payment", "600", 0);  
- QuerySimpleIDs sq3 = new QuerySimpleIDs("name", "Rafael8", 0);  
+
+ String table = "order";
+ QuerySimpleIDs sq1 = new QuerySimpleIDs(table, "age", "36", 0);  
+ QuerySimpleIDs sq2 = new QuerySimpleIDs(table, "payment", "600", 0);  
+ QuerySimpleIDs sq3 = new QuerySimpleIDs(table, "name", "Rafael8", 0);  
 		
  LFuture<int[]> ids1 = tc.dispatch(sq1);  
  LFuture<int[]> ids2 = tc.dispatch(sq2);  
@@ -42,7 +44,7 @@ It is an interpreter pattern that we need.  The following example is an query wi
  * again we use LFuture to accept the return result.  
  * In this case, it is an array of records.  
  */  
- LFuture<ArrayList<Record32KBytes>> results = tc.dispatch(new QueryRecs(result_ids));
+ LFuture<ArrayList<Record32KBytes>> results = tc.dispatch(new QueryRecs(table, result_ids));
 ```
 
 ```OpsStack``` pushes data and operations into a stack, and execute them one by one. It is a very simple interpreter. The complete example is [Interpreter](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/ExamplesAdvanced/Case0Interpreter.java).
