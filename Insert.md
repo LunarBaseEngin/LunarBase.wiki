@@ -3,6 +3,12 @@ Records may coming from a network channel or a local invocation. LunarBase packs
 ```
 String db_root = "/home/feiben/DBTest/SeventhDB";  
 DBTaskCenter tc = new DBTaskCenter(db_root);  
+
+String table = "order";
+		
+tc.getActiveDB().createTable(table); 
+tc.getActiveDB().openTable(table);
+		
  		
 /*  
  * Step 1: construct an object of a records array  
@@ -18,7 +24,7 @@ DBTaskCenter tc = new DBTaskCenter(db_root);
  /*  
   * Step2: dispatch it. LunarBase engine handles it.  
   */  
- tc.dispatch(new IncommingRecords(records));  
+ tc.dispatch(new IncommingRecords(table, records));  
  tc.saveDB();  
 
 ```		
