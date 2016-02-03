@@ -30,7 +30,7 @@ Then we register it, of course the original one will be replaced. The complete c
 ``` 
  String db_root = "/home/feiben/DBTest/SeventhDB";  
  DBTaskCenter tc = new DBTaskCenter(db_root);  
-		
+ String table = "order";		
  /*    
   * Step1: create an instance of result handler,   
   * in which we process the query results.   
@@ -50,7 +50,7 @@ Then we register it, of course the original one will be replaced. The complete c
  /*
   * Step3: then construct a new query, see if my new handler works :-)  
   */  
- QuerySimple sq = new QuerySimple("age", "36", 1000);  
+ QuerySimple sq = new QuerySimple(table, "age", "36", 1000);  
  tc.dispatch(sq);   
 		
  tc.shutdownDB();
