@@ -11,7 +11,7 @@ QueryRange sq = new QueryRange(table, "age", 25, 38);
 LFuture<int[][]> result_ids = tc.dispatch(sq);
 
 ``` 
-```QueryRange("age", 25, 38)``` is a LunarBase object consists of a name of property, the starting value and the end value user want to search. In this example, the property is ```age```, from 25 to 38. As all kinds of queries, send ```QueryRange``` to ```DBTaskCenter```, then we have the ids of all the satisfying records.
+```QueryRange(table, "age", 25, 38)``` is a LunarBase object consists of a name of property, the starting value and the end value user want to search. In this example, the property is ```age```, from 25 to 38. As all kinds of queries, send ```QueryRange``` to ```DBTaskCenter```, then we have the ids of all the satisfying records.
  
 
 ```
