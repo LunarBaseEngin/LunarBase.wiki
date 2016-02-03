@@ -7,7 +7,7 @@ To perform range query, user must turn on LunarMax real-time module. Consult [Lu
  * Step 1: construct a new range query   
  */   
 
-QueryRange sq = new QueryRange("age", 25, 38);
+QueryRange sq = new QueryRange(table, "age", 25, 38);
 LFuture<int[][]> result_ids = tc.dispatch(sq);
 
 ``` 
