@@ -18,8 +18,9 @@ The query language is quite simple.
  * Here print out the latest 200 results that match.   
  * if the input count is less than 0, engine prints all the  
  * records that matches.  
- */  
- QuerySimple sq = new QuerySimple("age", "25", 200);  
+ */ 
+ String table = "order"; 
+ QuerySimple sq = new QuerySimple(table, "age", "25", 200);  
  tc.dispatch(sq);  
 ``` 
 
