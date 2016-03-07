@@ -71,7 +71,9 @@ There are two modes we support:
 Turning ```rt_virtual_mem_enabled = off```, then LunarMax acquires memory directly from OS. 
 The OS takes the responsibility to swap in-and-out hot and cold pages between main memory and system swap space. 
 In this mode, LunarMax has no control of how many memory will be used, and will race memory resource with other services 
-# running on the same server.  
+running on the same server.  
+
+# Use SSD as a cheaper memory  
 
 If your site has a high traffic and your server has many services consuming memories, we may suggest you turn on ```rt_virtual_mem_enabled = on```. 
 
