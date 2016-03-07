@@ -1,5 +1,5 @@
 
-LunarMax has its own virtual memory system, using extra disk space as virtual memory in case the physical memory of a server is not sufficient.  
+LunarMax has its own virtual memory system, using extra disk space as virtual memory in case the physical memory of a server is not sufficient, or user just want to limit the memory usage of LunarBase.  
 
 There are two modes we support:   
 
