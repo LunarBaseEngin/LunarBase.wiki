@@ -65,4 +65,5 @@ Leave ```rt_order```, ```rt_order``` and ```rt_threads``` the default values if 
 
 The columns listed in ```rt_analysable``` are quite similar to the primary index of a normal database, but they are different. Primary index will never allow duplicated keys, but ```rt_analysable``` properties can. For instance, you may search all the records that have ```payment=300```, LunarMax returns a records list. But if treat ```payment``` a primary key, there is only one record allowed to have the key ```payment=300```.   
 
-# Use SSD as a cheaper memory  
+Next we will [use SSD as a cheaper memory](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory), giving real-time computation more flexible choice in memory control.    
+  
