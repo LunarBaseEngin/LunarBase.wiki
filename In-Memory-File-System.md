@@ -12,5 +12,5 @@ one column, e.g. int:payment, and each record has size limitation up to 32 KB:
 
 More columns definitely cost more memory space, but linearly. You shall prepare a server with, say 100GB, memory if you will have billions of records to process in real time.
 
-LunarMax supports using extra disk as memory just like what modern operation system does. Consult this mode [```rt_virtual_mem_enabled = on```](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration) for 
+LunarMax supports using extra disk as memory just like what modern operation system does. Consult this mode [```rt_virtual_mem_enabled = on```](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory) for 
 how to replace the default OS virtual memory system, and use an extra SSD space as much more cheaper memory.
