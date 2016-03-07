@@ -13,9 +13,10 @@
 3 [**Real Time Computation: LunarMax**](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)  
 3.1 [In-Memory File System: Memory Estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)  
 3.2 [Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)  
-3.3 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)  
-3.4 [HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)  
-3.5 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)  
+3.3 [Use SSD as a cheaper memory](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)  
+3.4 [Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)  
+3.5 [HE Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)  
+3.6 [High Availability](https://github.com/LunarBaseEngin/Application/wiki/Big-Memory-VS.-Cluster)  
 
 4 [**Create a database**](https://github.com/LunarBaseEngin/Application/wiki/Create-database)  
 4.1 [Three modes](https://github.com/LunarBaseEngin/Application/wiki/three-mode)  
