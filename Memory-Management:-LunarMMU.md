@@ -8,4 +8,4 @@ LunarMMU is not a memory system for general purpose. It is for LunarBase and cac
 
 But as the plummet of hard disk price, so is the memory price. This trade off is much worthy.
 
-Not only LunarMMU allocates memory directly from OS, but also it gets memory from LunarMax, witch virtualizes extra disk space as memory. It is quite similar to what operation system does. Consult this chapter for its advantage and scenario.   
+Not only LunarMMU allocates memory directly from OS, but also it gets memory from LunarMax, which virtualizes extra disk space as memory. It is quite similar to what operation system does. Consult this [chapter](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory) for its advantage and scenario.   
