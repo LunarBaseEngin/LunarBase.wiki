@@ -1,5 +1,5 @@
 
-LunarMax has its own virtual memory system, using extra disk space as virtual memory in case the physical memory of a server is not sufficient, or user just want to limit the memory usage of LunarBase.  
+LunarMax has its own virtual memory system, using extra disk space as virtual memory in case the physical memory of a server is not sufficient, or user just want to limit the memory usage of LunarBase.  It exposes its interface of alloc/free to [LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU) just as a standard malloc/free of glibc does.
 
 There are two modes we support:   
 
