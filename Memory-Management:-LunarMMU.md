@@ -7,3 +7,5 @@ For any server-end middle ware, stability is the most important thing. A well de
 LunarMMU is not a memory system for general purpose. It is for LunarBase and cache only. There is a price payed for the above three advantages. The memory occupation will be little more bigger than that is really needed.
 
 But as the plummet of hard disk price, so is the memory price. This trade off is much worthy.
+
+Not only LunarMMU allocates memory directly from OS, but also it gets memory from LunarMax, witch virtualizes extra disk space as memory. It is quite similar to what operation system does. Consult this chapter for its advantage and scenario.   
