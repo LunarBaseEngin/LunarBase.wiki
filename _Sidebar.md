@@ -8,7 +8,7 @@
 2.2 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
 2.3 [Garbage Collection](https://github.com/LunarBaseEngin/Application/wiki/Garbage-Collection)    
 2.4 [Transaction Log](https://github.com/LunarBaseEngin/Application/wiki/Transaction-Log)    
-2.5 [JOIN via Denormalization](https://github.com/LunarBaseEngin/Application/wiki/JOIN-via-materialized-view)  
+2.5 [JOIN via materialized view](https://github.com/LunarBaseEngin/Application/wiki/JOIN-via-materialized-view)  
 
 3 [**Real Time Computation: LunarMax**](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)  
 3.1 [In-Memory File System: Memory Estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)  
