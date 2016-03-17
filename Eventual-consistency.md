@@ -12,7 +12,7 @@ In a view this user may have hundreds of products purchased:
 
 When he changes his age from 28 to 29 in table user, which is quick, all his hundreds of orders in view must be updated. Maybe there is hundreds of disk visitation, so always we use back ground threads to finish this task.
 
-This extra view is for data query only. Any changes of a user must firstly update his record in the original user table, where stores the origin latest data, and then we notify the back ground thread to update all the related view. LunarBase executes this process strictly, otherwise the view may have inconsistency data.   
+This extra view is for data query only. Any changes of a user must firstly update his record in the underlying user table, where stores the origin latest data, and then we notify the back ground thread to update all the related views. LunarBase executes this process strictly, otherwise the view may have inconsistency data.   
 
 Visualization of this process is as below:    
 ```
@@ -28,6 +28,6 @@ update 2: notifies the view thread to update related records;
 update 2: finishes;  
 ...  
 ```    
-If any disorder occurs, then update 2 may cover the change of update 1, and finally we have a user "jackson senior" with age 28! Or if we select user data from a view to update, then there is no guarantee that the data will be consistent, since the original user table may already has a new version.  
+If any disorder occurs, then update 2 may rewrite the change of update 1, and finally we have a user "jackson senior" with age 28! Or if we select user data from a view to update, then there is no guarantee that the data will be consistent, since the underlying user table may already has a new version.  
 
 Materialized view is not the only one choice for both data consistency and quick query. It is incremental, which means any change only updates the affected records in a view. Also it is on demand, views have different priorities, and may be updated in the middle night to avoid the high traffic moments. 
