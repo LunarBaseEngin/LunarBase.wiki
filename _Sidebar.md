@@ -34,7 +34,7 @@
 8 [**Delete**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
  
 9 [**Materialized view**]()  
-9.1 [Eventual consistency]()  
+9.1 [Eventual consistency](https://github.com/LunarBaseEngin/Application/wiki/Eventual-consistency)  
 9.2 [Update]()  
 9.3 [MVCC in LunarBase]()  
 9.4 [Easy JOIN via denormalization]()  
