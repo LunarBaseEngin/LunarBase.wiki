@@ -22,13 +22,15 @@ while records in user model is like:
 
 A straightforward method is to select all the popular products from order table, and filter each of them by user' age from another table. If we select out the top 100 products, we still have to query user table 100 times to check it out the age range. It's time wasting, not a database friendly way.
 
-A materialized view just builds an redundant data table, which denormalize user columns into each of his order like this:  
+A materialized view just builds an redundant data table, which denormalizes user columns into each of his order like this:  
 ```
-{name=jackson, payment=500, product=phone, popularity=5, age=28}  
-{name=raphael, payment=1500, product=TV, popularity=3, age=45}  
-{name=jackson, payment=45, product=book, popularity=4, age=28} 
+{view_name=jackson, view_payment=500, view_product=phone, view_popularity=5, view_age=28}  
+{view_name=raphael, view_payment=1500, view_product=TV, view_popularity=3, view_age=45}  
+{view_name=jackson, view_payment=45,view_ product=book, view_popularity=4, view_age=28} 
 ...... 
 ```  
+
+All the columns is with a prefix "view_", it could be any at your convenience.  
 
 That's it. Materialized view doubles the storage space but greatly speed up the data query. To execute the same task, we just need to select from this view where ```"popularity >= 4 and (25 <= age <= 35)"```, with both columns have correctly built secondary index. It is two times database queries plus one time set intersection.
 
