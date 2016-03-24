@@ -31,13 +31,13 @@ rt_vm_swap = /data/rocku/DBTest/Swap
 The testing data set has 5,000,000 records, each has columns ```name, payment, product, time_stemp```, 
 among which ```name, payment``` and ```product``` are searchable.  
 
-Here is the system status when running:  
+Here is the system status when the test is running:  
 ```
 Cpu(s): 67.1%us, 34.2%sy, 0.0%ni, 0.0%id, 0.0%wa, 0.0%hi, 0.0%si, 0.0%st,    
 Mem:    1920740k total, 1850736k used, 70308k free,   14932k buffers    
 Swap:         0k total,       0k used,     0k free,  601032k cached  
 ```
-Be noticed, here the Swap printout is the Linux Swap, not LunarBase Swap.  
+Be noticed, here the Swap printout is the Linux Swap, not the LunarBase Swap.  
 ``` 
 PID    USER        PR NI    VIRT   RES   SHR  S  %CPU  %MEM  
 18400  rocku       20  0   4464m  719m  5488  S  99.2  38.3  
