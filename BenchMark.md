@@ -18,7 +18,7 @@ Memory:
 MemTotal:        : 1920740KB  
 ```  
 
-LunarBase has real-time mode, virtual memory enabled, and the maximum physical memory use will be ```256MB = 1<<28```:    
+LunarBase has real-time mode, virtual memory enabled, and the maximum physical memory use for each searchable column will be ```256MB = 1<<28```:    
 ```
 rt_mode = on    
 rt_mem_page_size = 12    
@@ -45,5 +45,4 @@ PID    USER        PR NI    VIRT   RES   SHR  S  %CPU  %MEM
 
 Since we have 3 searchable columns, and each has memory limitation 256MB, 
 so the total physical memory use is 719MB in this test. 
-
 
