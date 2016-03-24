@@ -29,7 +29,7 @@ rt_vm_swap = /data/rocku/DBTest/Swap
 ```
 
 The testing data set has 5,000,000 records, each has columns ```name, payment, product, time_stemp```, 
-among which ```name, payment and product``` are searchable.  
+among which ```name, payment``` and ```product``` are searchable.  
 
 Here is the system status when running:  
 ```
