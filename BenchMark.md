@@ -18,7 +18,7 @@ Memory:
 MemTotal:        : 1920740KB  
 ```  
 
-LunarBase has real-time mode and virtual memory enabled, full index mode disabled, and the maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be keep in cache:    
+LunarBase has real-time mode and virtual memory enabled, full index mode disabled. The maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be kept in cache. Can be more if your budget allows:    
 ```
 #....................#
 cache_records_in_memory = 18
