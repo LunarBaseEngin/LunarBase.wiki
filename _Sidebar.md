@@ -1,7 +1,8 @@
 1 [**Home**](https://github.com/LunarBaseEngin/Application/wiki)  
 1.1 [summary](https://github.com/LunarBaseEngin/Application/wiki/Summary)  
 1.2 [System Preparation](https://github.com/LunarBaseEngin/Application/wiki/System-Preparation)  
-1.3 [When LunarBase is your best choice]( )
+1.3 [When LunarBase is your best choice]( )  
+1.4 [Benchmark](https://github.com/LunarBaseEngin/Application/wiki/BenchMark)  
 
 2 [**Data Model And Process**](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)  
 2.1 [Why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache)  
