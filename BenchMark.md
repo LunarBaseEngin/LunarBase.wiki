@@ -50,3 +50,12 @@ PID    USER        PR NI    VIRT   RES   SHR  S  %CPU  %MEM
 Since we have 3 searchable columns, and each has memory limitation 256MB, 
 so the total physical memory use is 719MB in this test. 
 
+#Report of Insert:  
+```  
+dbname = /data/rocku/DBTest/RTSeventhDB  
+total records = 5,000,000  
+maximum 5000 insert takes 1138625519 ns  
+minimum 5000 insert takes 94372679 ns  
+average 5000 insert takes 395830329 ns
+total time: 395.8303 s  
+```  
