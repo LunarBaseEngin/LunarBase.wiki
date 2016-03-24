@@ -3,7 +3,8 @@
 1.2 [System Preparation](https://github.com/LunarBaseEngin/Application/wiki/System-Preparation)  
 1.3 [When LunarBase is your best choice]( )  
 1.4 [Benchmark](https://github.com/LunarBaseEngin/Application/wiki/BenchMark)  
-
+1.5 [Power consumption](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
+  
 2 [**Data Model And Process**](https://github.com/LunarBaseEngin/Application/wiki/Data-Model)  
 2.1 [Why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache)  
 2.2 [Memory Management: LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU)  
@@ -41,8 +42,11 @@
 9.4 [Easy JOIN via denormalization]()  
 9.5 [CRUD in view]()  
   
-10 [**Power Consumption**](https://github.com/LunarBaseEngin/Application/wiki/Power-Consumption)  
-
+10 [**Distributed integration with**]()  
+10.1 [Kafka]()  
+10.2 [Storm]()  
+10.3 [Spark]()    
+ 
 11 [**Storage: Lunar Virtual File System**](https://github.com/LunarBaseEngin/Application/wiki/Storage:-Lunar-Virtual-File-System)
 
 12 [**Getting Started**](https://github.com/LunarBaseEngin/Application/wiki/Getting-Started)
