@@ -35,10 +35,8 @@ rt_vm_swap = /data/rocku/DBTest/Swap
 
 Consult [three modes](https://github.com/LunarBaseEngin/Application/wiki/three-mode) of how LunarBase works to get a whole picture of it. At present, the full index mode is not supported officially.  
 
-The testing data set has 5,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named user_order_view. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
-among which ```name, payment``` and ```product``` are searchable.  
-
-Actually it is a materialized view of two tables ```order``` and ```user``` 
+The testing data set has 5,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named ```user_order_view```. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
+among which ```name, payment``` and ```product``` are searchable.    
 
 Here is the system status when the test was running:  
 ```
