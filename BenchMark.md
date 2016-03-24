@@ -32,8 +32,10 @@ rt_max_virtual_pte = 12
 rt_vm_swap = /data/rocku/DBTest/Swap  
 ```
 
-The testing data set has 5,000,000 records, each has columns ```name, payment, product, time_stemp```, 
+The testing data set has 5,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named user_order_view. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
 among which ```name, payment``` and ```product``` are searchable.  
+
+Actually it is a materialized view of two tables ```order``` and ```user``` 
 
 Here is the system status when the test is running:  
 ```
@@ -64,7 +66,7 @@ Apparently, more searchable columns costs more time to insert.
 #Report of range query and point query:  
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
-search table = order 
+search table = order_user_view   
 search columns = payment, name, product  
 total records = 5,000,000  
 average records in range = 1236 recs  
