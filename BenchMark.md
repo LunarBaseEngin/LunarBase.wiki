@@ -1,4 +1,4 @@
-We perform tests on a cheap cloud machine, 1-core Intel Xeon CPU, 2.6 G memory and 100GB HDD, without SSD acceleration. We put Swap files on a separate directory for the use of Lunar virtual memory. Here is what the system configured:  
+We perform tests on a cheap cloud machine, 1-core 2.6GHz Intel Xeon CPU, 2.0 G memory and 100GB HDD, without SSD acceleration. We put Swap files on a separate directory for the use of Lunar virtual memory. Here is what the system configured:  
 
 CPU:  
 ```
