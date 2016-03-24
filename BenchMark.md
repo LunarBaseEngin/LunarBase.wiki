@@ -18,12 +18,13 @@ Memory:
 MemTotal:        : 1920740KB  
 ```  
 
-LunarBase has real-time mode, virtual memory enabled, and the maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be keep in cache:    
+LunarBase has real-time mode and virtual memory enabled, full index mode disabled, and the maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be keep in cache:    
 ```
 #....................#
 cache_records_in_memory = 18
 
 #....................#
+full_index_mode = off  
 rt_mode = on    
 rt_mem_page_size = 12    
 rt_virtual_mem_enabled = on  
@@ -31,6 +32,8 @@ rt_max_memory = 28
 rt_max_virtual_pte = 12  
 rt_vm_swap = /data/rocku/DBTest/Swap  
 ```
+
+
 
 The testing data set has 5,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named user_order_view. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
 among which ```name, payment``` and ```product``` are searchable.  
