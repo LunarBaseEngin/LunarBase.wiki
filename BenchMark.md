@@ -66,7 +66,7 @@ Apparently, more searchable columns costs more time to insert.
 dbname = /data/rocku/DBTest/RTSeventhDB  
 search table = order 
 search columns = payment, name, product  
-average records in range = 1500 recs  
+average records in range = 1236 recs  
 total searches = 25,000,000  
 search result having maximum 1500 records takes(ms):  2981.41255 (ms)
 average range query costs(ms):  25.0063029 (ms)  
