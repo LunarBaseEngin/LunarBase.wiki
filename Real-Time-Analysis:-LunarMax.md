@@ -6,11 +6,13 @@ LunarMax is the real time module integrated in LunarBase that provides extremely
 
 We talk about it in the following sectors, see how LunarMax greatly accelerate your business and simplify your IT environment:
 
-[Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)
+[Configuration](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Configuration)  
 
-[In-Memory File System: Memory estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)
+[In-Memory File System: Memory estimation](https://github.com/LunarBaseEngin/Application/wiki/In-Memory-File-System)  
 
-[Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)
+[Use SSD as a cheaper memory](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory)  
+
+[Data Safety](https://github.com/LunarBaseEngin/Application/wiki/Data-Safety)  
 
 [High End Server VS. Cluster](https://github.com/LunarBaseEngin/Application/wiki/HE-Server-VS.-Cluster)
 
