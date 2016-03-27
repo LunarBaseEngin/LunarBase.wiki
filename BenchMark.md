@@ -67,6 +67,7 @@ average 5000 insert takes 395830329 ns
 Apparently, more searchable columns costs more time to insert.   
 
 #Report of range query and point query:  
+Group 1:  
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
 search table = order_user_view   
@@ -77,5 +78,18 @@ total searches = 25,000,000
 search result having maximum 1500 records takes(ms):  2981.41255 (ms)
 average range query costs(ms):  25.0063029 (ms)  
 average point query costs(ms):  0.016008400 (ms)   
+```  
+
+Group 2:  
+```  
+dbname = /data/rocku/DBTest/RTSeventhDB  
+search table = order_user_view   
+search columns = payment, name, product  
+total records = 10,000,000  
+average records in range = 3316 recs  
+total searches = 25,000,000  
+search result having maximum ____ records takes(ms):  (ms)
+average range query costs(ms): (ms)  
+average point query costs(ms): (ms)   
 ```  
   
