@@ -50,11 +50,12 @@ Swap:         0k total,       0k used,     0k free,  601032k cached
 Be noticed, here the Swap printed out is the Linux Swap, not the LunarBase Swap.  
 ``` 
 PID    USER        PR NI    VIRT   RES   SHR  S  %CPU  %MEM  
-18400  rocku       20  0   4464m  719m  5488  S  99.2  38.3  
+18400  rocku       20  0   4634m  2.5G  1724  S  28.3  66.8  
 ```  
 
 Since we have 3 searchable columns, and each has memory limitation 256MB, 
-so the total physical memory use is 719MB in this test. 
+so the total off-heap physical memory use is 768MB in this test. Java part uses 1.8G 
+heap memory.
 
 #Report of Insert:  
 ```  
