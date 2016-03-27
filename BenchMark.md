@@ -15,7 +15,7 @@ cache size       :  20480 KB
 Memory:   
 ```
 [rocku@iz25damtesuZ ~]$ grep MemTotal /proc/meminfo  
-MemTotal:        : 1920740KB  
+MemTotal:        : 3921020KB  
 ```  
 
 LunarBase has real-time mode and virtual memory enabled, full index mode disabled. The maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be kept in cache. Can be more if your budget allows:    
@@ -44,7 +44,7 @@ among which ```name, payment``` and ```product``` are searchable.
 Here is the system status when the test was running:  
 ```
 Cpu(s): 67.1%us, 34.2%sy, 0.0%ni, 0.0%id, 0.0%wa, 0.0%hi, 0.0%si, 0.0%st,    
-Mem:    1920740k total, 1850736k used, 70308k free,   14932k buffers    
+Mem:    3921020k total, 1850736k used, 70308k free,   14932k buffers    
 Swap:         0k total,       0k used,     0k free,  601032k cached  
 ```
 Be noticed, here the Swap printed out is the Linux Swap, not the LunarBase Swap.  
@@ -59,11 +59,10 @@ so the total physical memory use is 719MB in this test.
 #Report of Insert:  
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
-total records = 5,000,000  
+total records = 10,000,000  
 maximum 5000 insert takes 1138625519 ns  
 minimum 5000 insert takes 94372679 ns  
-average 5000 insert takes 395830329 ns
-total time: 395.8303 s  
+average 5000 insert takes 395830329 ns 
 ```  
 Apparently, more searchable columns costs more time to insert.   
 
@@ -72,7 +71,7 @@ Apparently, more searchable columns costs more time to insert.
 dbname = /data/rocku/DBTest/RTSeventhDB  
 search table = order_user_view   
 search columns = payment, name, product  
-total records = 5,000,000  
+total records = 10,000,000  
 average records in range = 1236 recs  
 total searches = 25,000,000  
 search result having maximum 1500 records takes(ms):  2981.41255 (ms)
