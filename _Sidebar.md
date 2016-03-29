@@ -25,7 +25,7 @@
 4.2 [creation.conf settings](https://github.com/LunarBaseEngin/Application/wiki/creation.conf-settings)  
 4.3 [Table space](https://github.com/LunarBaseEngin/Application/wiki/TableSpace)  
 
-5 [**Insert records**](https://github.com/LunarBaseEngin/Application/wiki/Insert)
+5 [**Insertion**](https://github.com/LunarBaseEngin/Application/wiki/Insert)
 
 6 [**Point Query**](https://github.com/LunarBaseEngin/Application/wiki/Query)  
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/Application/wiki/ResultHandler)  
@@ -33,7 +33,7 @@
 
 7 [**Range Query**](https://github.com/LunarBaseEngin/Application/wiki/RangeQuery)  
 
-8 [**Delete**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
+8 [**Deletion**](https://github.com/LunarBaseEngin/Application/wiki/Deletion)  
  
 9 [**Materialized view**]()  
 9.1 [Eventual consistency](https://github.com/LunarBaseEngin/Application/wiki/Eventual-consistency)  
