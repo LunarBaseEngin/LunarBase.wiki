@@ -9,8 +9,7 @@ Even in run-time, if you want some properties to be loaded for analysis, then cl
 # ---------------- real time mode ------------------------- #
 # rt_analysable is the properties that is for real time     #
 # searching, calculation, joining, grouping and anything in #
-# data analytics.                                           #
-# Must in format: data_type:property_name,...               #
+# data analytics.                                           # 
 # rt_mode can be on or off. if it is off,                   #
 # all rt_* variables will be disabled.                      #
 # --------------------------------------------------------- #
@@ -18,8 +17,7 @@ Even in run-time, if you want some properties to be loaded for analysis, then cl
 # full_index_mode will be officially supported  since version 1.0.
 full_index_mode = off
 
-rt_mode = on
-rt_analysable = string:order.name, int:order.payment, int:order.age, string:order.product
+rt_mode = on  
 
 # The memory page size of your system. For most cases, it is 4K = 1<<12 bytes
 rt_mem_page_size = 12
