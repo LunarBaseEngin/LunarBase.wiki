@@ -55,7 +55,7 @@ Consult [three modes](https://github.com/LunarBaseEngin/Application/wiki/three-m
 
 Consult [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) to learn how LunarBase virtual memory system works, how it controls physical memory use, avoiding resource race on a server and what the performance is.    
 
-The testing data set has 5,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named ```user_order_view```. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
+The testing data set has 10,000,000 order records, 1,000,000 users and 100,000 products. Join user data and order data by denormalizing columns into a materialized view named ```user_order_view```. Then the view has joined columns ```name, payment, product, time_stemp, age, degree, address, favorite, score```, 
 among which ```name, payment``` and ```product``` are searchable.    
 
 #Report of system status:  
