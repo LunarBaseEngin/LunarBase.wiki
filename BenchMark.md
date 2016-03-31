@@ -18,6 +18,24 @@ Memory:
 MemTotal:        : 3921020KB  
 ```  
 
+OS:  
+```
+[rocku@iz25damtesuZ ~]$ uname -a  
+Linux iz25damtesuZ 2.6.32-573.18.1.e16.x86_64
+```  
+GCC:    
+```
+[rocku@iz25damtesuZ ~]$ gcc -version  
+gcc version 4.8.4 (GCC)
+```  
+JAVA:  
+```
+[rocku@iz25damtesuZ ~]$ java -version  
+java version 1.8.0_60  
+Java(TM) SE Runtime Enviroment (build 1.8.0_60-b27)  
+Java HotSpot(TM) 64-bit Server VM (build 25.60-b23, mixed mode)  
+```   
+
 LunarBase has real-time mode and virtual memory enabled, full index mode disabled. The maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be kept in cache. Can be more if your budget allows:    
 ```
 #....................#
