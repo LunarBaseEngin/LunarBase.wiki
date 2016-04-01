@@ -36,7 +36,7 @@ Java(TM) SE Runtime Enviroment (build 1.8.0_60-b27)
 Java HotSpot(TM) 64-bit Server VM (build 25.60-b23, mixed mode)  
 ```   
 
-LunarBase has real-time mode and virtual memory enabled, full index mode disabled. The maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be kept in cache. Can be more if your budget allows:    
+On the database side, we have real-time mode and virtual memory enabled, full index mode disabled. The maximum physical memory use for each searchable column will be ```256MB = 1<<28```, and maximum ```256k = 1 << 18``` hot records will be kept in cache. Can be more if your budget allows:    
 ```
 #....................#
 cache_records_in_memory = 18
@@ -73,7 +73,7 @@ PID    USER        PR NI    VIRT   RES   SHR  S  %CPU  %MEM
 
 Since we have 3 searchable columns, and each has memory limitation 256MB, 
 so the total off-heap physical memory use is 768MB in this test. Java part uses 1.8G 
-heap memory.
+heap memory. You may specify the JVM heap memory use by proper starting up parameters. 
 
 #Report of Insert:  
 ```  
