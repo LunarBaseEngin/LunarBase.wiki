@@ -10,6 +10,6 @@ Besides the basic CRUD operations that a database shall provide, LunarBase achie
 
 For records stored, user queries any column by specifying its value you seek. Queries are ```"payment=300", "payment=300 AND 10<= age <=25"```, or something like these. These functionalities are supported by [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for its mechanism and usage.
 
-Vertical scalability, real time computation, big memory and no fragments, join relational tables, transactional log, these features together make LunarBase your best choice for your forever-online business.  
+Vertical scalability, real time computation, big memory and none-pause garbage collection, join relational tables, transactional log, these features together make LunarBase your best choice for your forever-online business.  
 
 Knowledge base can be found here: https://github.com/LunarBaseEngin/Application/blob/master/LunarBase%20--%20A%20database%20engin%20for%20managing%20very%20large%20amounts%20of%20data%20--%20EN%20--V0.8.pdf
