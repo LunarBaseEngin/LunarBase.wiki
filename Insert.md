@@ -32,14 +32,14 @@ if(!tc.getActiveDB().hasTable(table))
 		/*
 		 * Step2: dispatch it. LunarBase engine handles it.
 		 */
-		LFuture<Record32KBytes[]> interted = tc.dispatch(new IncommingRecords(table, records));
+		LFuture<Record32KBytes[]> inserted = tc.dispatch(new IncommingRecords(table, records));
 		tc.saveDB();
 		
 		/*
 		 * check if all the records inserted correctly. 
 		 * If one fails, its rec_id is -1;
 		 */
-		Record32KBytes[] all_recs = interted.get();
+		Record32KBytes[] all_recs = inserted.get();
 		for(int i=0; i < all_recs.length; i++)
 		{
 			if(all_recs[i].getID() == -1)
