@@ -22,7 +22,9 @@ LFuture<int[][]> result_ids = tc.dispatch(sq);
  */
 if(result_ids.get()!=null)
 {
-  LFuture<ArrayList<Record32KBytes>> results = tc.dispatch(new QueryRecs(table, result_ids.get()[1]));	
+  LFuture<ArrayList<Record32KBytes>> results = 
+                    tc.dispatch(new QueryRecs(table, result_ids.get()[1]));	
+
   tc.dispatch(new QueryResult(results.get()));
 }
 ```
