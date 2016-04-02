@@ -30,4 +30,6 @@ update 2: finishes;
 ```    
 If any disorder occurs, then update 2 may rewrite the change of update 1, and finally we have a user "jackson senior" with age 28! Or if we select user data from a view to update, then there is no guarantee that the data will be consistent, since the underlying user table may already has a new version.  
 
-Materialized view is not the only one choice for both data consistency and quick query. It is incremental, which means any change only updates the affected records in a view. Also it is on demand, views have different priorities, and may be updated in the middle night to avoid the high traffic moments. 
+Materialized view is not the only one choice for both data consistency and quick query. But it's exclusive advantage is it incremental update, which means any change only updates the affected records in a view. Also it is on demand, views have different priorities, and may be updated in the middle night to avoid the high traffic moments. 
+
+As a data redundant of the underlying table,  view is invented for demonstration purpose. When time change, some old view will be discarded, and new view is designed to show new business logic. This evolution is very cheap, since we do not have to redesign the underlying data structure, and migrant old data to fit new table schema. 
