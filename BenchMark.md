@@ -25,7 +25,7 @@ Linux iz25damtesuZ 2.6.32-573.18.1.e16.x86_64
 ```  
 GCC:    
 ```
-[rocku@iz25damtesuZ ~]$ gcc -version  
+[rocku@iz25damtesuZ ~]$ gcc -v  
 gcc version 4.8.4 (GCC)
 ```  
 JAVA:  
