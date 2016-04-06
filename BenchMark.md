@@ -105,10 +105,10 @@ dbname = /data/rocku/DBTest/RTSeventhDB
 search table = order_user_view   
 search columns = payment, name, product  
 total records = 10,000,000  
-average records in range = 3316 recs  
+average records in range = 2316 recs  
 total searches = 25,000,000  
-search result having maximum ____ records takes(ms):  (ms)
-average range query costs(ms): (ms)  
-average point query costs(ms): (ms)   
+search result having maximum 2500 records takes(ms): 1998.1445 (ms)
+average range query costs(ms): 310.5773 (ms)  
+average point query costs(ms): 0.010(ms)   
 ```  
   
