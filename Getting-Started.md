@@ -11,7 +11,7 @@ Following the examples to get started. Runnable java examples are under the fold
 ```
 
 Where within the creation.conf, it tells us the database is located under ```root_path=/home/feiben/DBTest/```, 
-and the name is ```SeventhDB```.
+and the name is ```RTSeventhDB```.
 ``` 
 # ----------------#  
 # Global settings #  
@@ -28,7 +28,19 @@ So the db root is ```/home/feiben/DBTest/SeventhDB```. The DBTaskCenter knowns f
 ```
 String db_root = "/home/feiben/DBTest/SeventhDB";  
 DBTaskCenter tc = new DBTaskCenter(db_root);  
- 		
+String table = "order";
+if(!tc.getActiveDB().hasTable(table))
+{
+    tc.getActiveDB().createTable(table); 
+    tc.getActiveDB().openTable(table);  
+}
+		
+LunarTable l_table = tc.getActiveDB().getTable(table);
+l_table.addSearchable("string", "name");
+l_table.addSearchable("int", "payment");
+l_table.addSearchable("int", "age");
+		
+			
 /*  
  * Step 1: construct an object of a records array  
  */  
@@ -40,18 +52,18 @@ DBTaskCenter tc = new DBTaskCenter(db_root);
  records[4] = "{name=Rafael9, payment=700, age=25}";  
  records[5] = "{name=John9, payment=700, age=36}";  
  		
- /*  
-  * Step2: dispatch it. LunarBase engine handles it.  
-  */  
- tc.dispatch(new IncommingRecords(records));  
- tc.saveDB();  
- 		
+ /*
+  * Step2: dispatch it. LunarBase engine handles it.
+  */
+ LFuture<Record32KBytes[]> inserted = tc.dispatch(new IncommingRecords(table, records));
+ tc.saveDB();
+ 	
  /*  
   * Step 3: Test query, see if they are correctly inserted,   
   * and if property-value pair can be retrieved.   
   */  
- QuerySimple sq = new QuerySimple("age", "36", 200);  
- tc.dispatch(sq);  
+ QuerySimple sq = new QuerySimple(table, "age", "36", 200);
+ tc.dispatch(sq);
  		
  /*  
   * Step 4: Must not forget to shut down the db.  
