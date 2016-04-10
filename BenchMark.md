@@ -75,7 +75,7 @@ Since we have 3 searchable columns, and each has memory limitation 256MB,
 so the total off-heap physical memory use is 768MB in this test. Java part uses 1.8G 
 heap memory. You may specify the JVM heap memory use by proper starting up parameters. 
 
-#Report of Insert:  
+#Report of Insertion:  
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
 total records = 10,000,000  
