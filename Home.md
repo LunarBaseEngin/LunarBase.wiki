@@ -2,12 +2,16 @@ Welcome to the LunarBase Engine wiki!
 
 LunarBase engine targets a [real time analysis](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) and free-style database engine, managing 2 billions records in one table, where each record has a size limitation up to 32k bytes. Therefore 64 TB data can be stored and queried via one table of LunarBase.
 
+#Non-pause GC
 The key challenge for a server end software is the memory fragments generated after a period of time running. Fragments slow down the system, unless user restart the OS, the resource will be eaten up soon or later. LunarBase has a [MMU(Memory Management Unit)](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU) to solve this pain point by none-pause garbage collection technique, with which we are able to manage hundreds of GB memory in practice.  
 
+#Big memory
 Administrators are enabled to configure a big direct memory caching hot data for quick access. Never need to deploy another third party cache solution. It is not only cost effective, but also much more important for data consistency and validation. These are pains-in-coding if applications have no choice but independent outer cache solutions. Consult [why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache) for an elaboration on this subject.   
 
+#Materialized view
 Besides the basic CRUD(Create, Read, Update, Delete) operations that a database shall provide, LunarBase achieves ACID by L-transaction interface that gets eventually consistency data. Operations like JOIN in traditional RDBMSs, are supported via materialized view by LunarMView. Materialized view separates read and write, then greatly accelerates query speed, and gets eventually consistency for any data updates. For very busy sites with data modeled by tons of 1-to-1, 1-to-many, many-to-many relations, LunarMView is the suitable interface managing this.  
 
+#Real time LunarMax, vertical scalability
 For records stored, user queries any column by specifying its value he seek. Queries are ```"payment=300", "payment=300 AND 10<= age <=25"```, or something like these. These functionalities are supported by [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for its mechanism and usage.
 
 Vertical scalability, real time computation, big memory and none-pause garbage collection, join relational tables, transactional log, these features together make LunarBase your best choice for your forever-online business.  
