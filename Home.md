@@ -8,6 +8,8 @@ The key challenge for a server end software is the memory fragments generated af
 #Big memory
 Administrators are enabled to configure a big direct memory caching hot data for quick access. Never need to deploy another third party cache solution. It is not only cost effective, but also much more important for data consistency and validation. These are pains-in-coding if applications have no choice but independent outer cache solutions. Consult [why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache) for an elaboration on this subject.   
 
+Since memory is a critical resource for server applications, Lunarbase allows you to configure extra disk(better be a SSD) as swap space, avoiding resource racing with OS or other services. [Using SSD as cheaper memory](https://github.com/LunarBaseEngin/LunarBase/wiki/Use-SSD-as-a-cheaper-memory) is the instruction on how to configure Lunarbase to do so.  
+    
 #Vertical scalability  
 LunarBase has no pre-defined schema for your data. You may extend your data model at any time to meet your business updates. The records in LunarBase is in this format: ```"{name=jackson, payment=500, age=36}" ```, while any property can be added or removed in the future use. Chapter [insertion](https://github.com/LunarBaseEngin/LunarBase/wiki/Insert) has more discussion on this subject.   
 
