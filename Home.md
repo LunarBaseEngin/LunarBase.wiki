@@ -19,4 +19,7 @@ For records stored, user queries any column by specifying its value he seek. Que
 
 Vertical scalability, real time computation, big memory and none-pause garbage collection, join relational tables, transactional log, these features together make LunarBase your best choice for your forever-online business.  
 
-Knowledge base in pdf can be found [here](https://github.com/LunarBaseEngin/Application/blob/master/LunarBase%20--%20A%20database%20engin%20for%20managing%20very%20large%20amounts%20of%20data%20--%20EN%20--V0.8.pdf)
+#Here we go  
+Following the right side navigation bar, you will learn how to use Lunarbase, how it works, what the benifits are. Or you may jump to the 10 minutes start [here](https://github.com/LunarBaseEngin/LunarBase/wiki/Getting-Started) to get a quick experience.  
+
+Knowledge base for LunarBase-0.8 in pdf can be found [here](https://github.com/LunarBaseEngin/Application/blob/master/LunarBase%20--%20A%20database%20engin%20for%20managing%20very%20large%20amounts%20of%20data%20--%20EN%20--V0.8.pdf), from which you will have the blueprint of the engine architecture.
