@@ -13,4 +13,14 @@ The table we created is "order", ```createTable(...)``` and ```opentable(...)```
 
 In non-relational database language, a table may be known as a model. In LunarBase context, one table may contain records with properties describing a purchase like ```userID```, ```payment```, ```product ```, ```timestamp```..., while another table is a model of user specific properties like ```userID```, ```name```, ```age```, ```favorite_color```, ```degree```, ```last_login_time```. The two table link each other with the ```userID``` column.
 
+You will specify which columns are searchable, meaning in real time analysis, the column data is well indexed for quick fetching the value(random point query or range query). For example, we need ```"name", "payment", "age"``` to be indexed:
+```
+LunarTable l_table = tc.getActiveDB().getTable(table);
+l_table.addSearchable("string", "name");
+l_table.addSearchable("int", "payment");
+l_table.addSearchable("int", "age");  
+```
+
+It is quite similar to the secondary index in traditional database systems, but in a free style of definition. Once the searchable columns is added, LunarBase build column redundant data storage in background thread. All the query system is built upon this data structure. 
+ 
 LunarBase enables multi-dimensional relational analysis, although it is a no-sql database system. We will talk about JOIN-like operations, denormalization, materialized view later, see how LunarBase handles these advanced features.   
