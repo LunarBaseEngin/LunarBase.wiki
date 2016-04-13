@@ -1,4 +1,4 @@
-![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/p2.png)Welcome to the LunarBase Engine wiki!
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_100_45.png)Welcome to the LunarBase Engine wiki!
 
 LunarBase engine targets a [real time analysis](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) and free-style database engine, managing 2 billions records in one table, where each record has a size limitation up to 32k bytes. Therefore 64 TB data can be stored and queried via one table of LunarBase.
 
