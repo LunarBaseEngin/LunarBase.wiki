@@ -21,6 +21,6 @@ l_table.addSearchable("int", "payment");
 l_table.addSearchable("int", "age");  
 ```
 
-It is quite similar to the secondary index in traditional database systems, but in a free style of definition. Once the searchable columns is added, LunarBase build column redundant data storage in background thread. All the query system is built upon this data structure. 
+It is quite similar to the secondary index that traditional database systems always implement, but in a free style of definition. Once the searchable columns is added, LunarBase build column redundant data storage in background thread. All the query system is built upon this data structure. 
  
 LunarBase enables multi-dimensional relational analysis, although it is a no-sql database system. We will talk about JOIN-like operations, denormalization, materialized view later, see how LunarBase handles these advanced features.   
