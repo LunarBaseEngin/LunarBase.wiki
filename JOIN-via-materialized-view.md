@@ -1,4 +1,4 @@
-![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/p2.png)JOIN is a technical operation that links multiple models(tables) together to export a user specified business data view. But few NO sql database has JOIN capability. LunarBase supports JOIN via denormalizing columns from multiple models to an extra view table storage for any complex data illustration. 
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/p2.png)JOIN is a logical operation that links multiple models(tables) together to export a user specified business data view. But few NO sql database has JOIN capability. LunarBase supports JOIN via denormalizing columns from multiple models to an extra view table storage for any complex data illustration. 
 
 This extra view called "materialized view".
 
@@ -20,7 +20,7 @@ while records in user model is like:
 ......
 ``` 
 
-A straightforward method is to select all the popular products from order table, and filter each of them by user' age from another table. If we select out the top 100 products, we still have to query user table 100 times to check it out the age range. It's time wasting, not a database friendly way.
+A straightforward method is to select all the popular products from order table, and filter each of them by user' age from another table. If we select out the top 100 products, we still have to query user table 100 times to check it out the age range. This procedure has a terrible performance, not a database friendly way.
 
 A materialized view just builds an redundant data table, which denormalizes user columns into each of his order like this:  
 ```
