@@ -1,4 +1,4 @@
-![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)We perform tests on a cheap cloud machine, 1-core 2.6GHz Intel Xeon CPU, 4.0 G memory and 100GB HDD, without SSD acceleration. We put [Swap](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory) files on a separate directory for the use of Lunar memory management unit. Here is what the system configured:  
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)We perform tests on a cheap cloud host, 1-core 2.6GHz Intel Xeon CPU, 4.0 G memory and 100GB HDD, without SSD acceleration. We put [Swap](https://github.com/LunarBaseEngin/Application/wiki/Use-SSD-as-a-cheaper-memory) files on a separate directory for the use of Lunar memory management unit. Here is what the system configured:  
 
 CPU:  
 ```
