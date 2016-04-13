@@ -1,4 +1,4 @@
-![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/p2.png)JOIN is a logical operation that links multiple models(tables) together to export a user specified business data view. But few NO sql database has JOIN capability. LunarBase supports JOIN via denormalizing columns from multiple models to an extra view table storage for any complex data illustration. 
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)JOIN is a logical operation that links multiple models(tables) together to export a user specified business data view. But few NO sql database has JOIN capability. LunarBase supports JOIN via denormalizing columns from multiple models to an extra view table storage for any complex data illustration. 
 
 This extra view called "materialized view".
 
