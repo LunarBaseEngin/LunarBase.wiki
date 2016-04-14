@@ -1,4 +1,4 @@
-![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)In [JOIN via materialized view](https://github.com/LunarBaseEngin/Application/wiki/JOIN-via-materialized-view), we have discussed the lower efficiency of direct query and filter, and introduced materialized view as a solution. Plus, we know there is a latency in updating a view when a user updates his profile.   
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)In [JOIN via materialized view](https://github.com/LunarBaseEngin/Application/wiki/JOIN-via-materialized-view), we have discussed the lower efficiency of direct query and filtering, and introduced materialized view as a solution. Plus, we know there is a latency in updating a view when a user updates his profile.   
 
 In a view this user may have hundreds of products purchased:  
 
