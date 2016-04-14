@@ -2,7 +2,7 @@
 
 This extra view called ["materialized view"](https://github.com/LunarBaseEngin/LunarBase/wiki/Eventual-consistency), known as a traditional methodology to accelerate query speed. RDBM systems always has a materialized view solution.  
 
-For simplicity, we use one table to represent one data model. The following example is a common scenario in an e-commerce site: users have profiles and users purchase products. Then we have two data models: user and order. The task for demonstration is quite simple but not straightforward: list top 100 the most popular products (with at least 4 stars popularity) that all the users aging from 25 to 35 purchased.
+For simplicity, we use one table to represent one data model. The following example is a common scenario in an e-commerce site: users have profiles and users purchase products. Then we have two data models: user and order. The task for demonstration is quite simple but not straightforward: list top 100 the most popular products (with at least 4 stars popularity) purchased by all the users who are aging from 25 to 35.
 
 records in order model are in this pattern:  
 ```
