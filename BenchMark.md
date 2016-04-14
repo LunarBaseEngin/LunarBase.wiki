@@ -86,7 +86,7 @@ average 5000 insert takes 395830329 ns
 Apparently, more searchable columns costs more time to insert.   
 
 #Report of range query and point query:  
-Group 1, small range, small cache:
+Group 1, small range, small cache, uniformly distributed query keys:
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
 cache_records_in_memory = 18  
@@ -100,7 +100,7 @@ average range query costs(ms):  25.0063029 (ms)
 average point query costs(ms):  0.016008400 (ms)   
 ```  
 
-Group 2, middle range, small cache:    
+Group 2, middle range, small cache, uniformly distributed query keys:    
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB 
 cache_records_in_memory = 18   
@@ -114,17 +114,18 @@ average range query costs(ms): 310.5773 (ms)
 average point query costs(ms): 0.010(ms)   
 ```  
 
-Group 3, middle range, middle cache:    
+Group 3, middle range, small cache, Gauss distributed query keys:    
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB 
-cache_records_in_memory = 21     
+cache_records_in_memory = 18     
 search table = order_user_view   
 search columns = payment, name, product  
 total records = 10,000,000  
 average records in range = 2536 recs  
 total searches = 25,000,000  
-search result having maximum 2500 records takes(ms):  (ms)
-average range query costs(ms): (ms)  
-average point query costs(ms): (ms)   
+search result having maximum 2500 records takes(ms):  566.7258 (ms)
+average range query costs(ms): 28.6333 (ms)  
+average point query costs(ms): 0.012(ms)   
 ```  
   
+Apparently, Gauss distributed query has a higher cache hit rate than the uniformly distributed ones. In real applications, Gauss or other distributions with peaks mimics well the real hot/cold data distribution, say, most recent visitation, most active user groups, etc. 
