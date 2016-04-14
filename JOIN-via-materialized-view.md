@@ -36,6 +36,6 @@ That's it. Materialized view doubles the storage space but greatly speed up the 
 
 Normally, we run a back ground tread to build this view, keeping it up to date. In real applications, there may be tens, even hundreds of different views for variant business purposes. Once a user updates his profile, all the views related to him will be updated. His update may not be seen immediately. But eventually the data is consistent. We call it eventually consistency. 
 
-LunarBase do not treat materialized view a black box to users. We left the choice to users to control how the view is built, what the program model is, and how it changes our way using a database. Consult chapter Materialized view for further elaboration. 
+LunarBase do not treat materialized view a black box to users. We left the choice to users to control how the view is built, what the program model is, and how it changes our way using a database. Consult chapter [Materialized view](https://github.com/LunarBaseEngin/LunarBase/wiki/Eventual-consistency) for further elaboration. 
 
  
