@@ -2,7 +2,7 @@
 
 CPU:  
 ```
-[rocku@iz25damtesuZ ~]$ cat /proc/cpuinfo  
+[rocku@iz25dXXXsuZ ~]$ cat /proc/cpuinfo  
 vendor_id        :  GenuineIntel  
 cpu family       :  6  
 model            :  62  
@@ -14,23 +14,23 @@ cache size       :  20480 KB
 ```
 Memory:   
 ```
-[rocku@iz25damtesuZ ~]$ grep MemTotal /proc/meminfo  
+[rocku@iz25dXXXsuZ ~]$ grep MemTotal /proc/meminfo  
 MemTotal:        : 3921020KB  
 ```  
 
 OS:  
 ```
-[rocku@iz25damtesuZ ~]$ uname -a  
-Linux iz25damtesuZ 2.6.32-573.18.1.e16.x86_64
+[rocku@iz25dXXXsuZ ~]$ uname -a  
+Linux iz25dXXXsuZ 2.6.32-573.18.1.e16.x86_64
 ```  
 GCC:    
 ```
-[rocku@iz25damtesuZ ~]$ gcc -v  
+[rocku@iz25dXXXsuZ ~]$ gcc -v  
 gcc version 4.8.4 (GCC)
 ```  
 JAVA:  
 ```
-[rocku@iz25damtesuZ ~]$ java -version  
+[rocku@iz25dXXXsuZ ~]$ java -version  
 java version 1.8.0_60  
 Java(TM) SE Runtime Enviroment (build 1.8.0_60-b27)  
 Java HotSpot(TM) 64-bit Server VM (build 25.60-b23, mixed mode)  
