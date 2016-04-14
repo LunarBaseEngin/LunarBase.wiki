@@ -1,6 +1,6 @@
 ![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)JOIN is a logical operation that links multiple models(tables) together to export a user specified business data view. But few No-sql database has JOIN capability. LunarBase supports JOIN via denormalizing columns from multiple models to an extra view table storage for any complex data illustration. 
 
-This extra view called ["materialized view"](https://github.com/LunarBaseEngin/LunarBase/wiki/Eventual-consistency), known as a traditional methodology to accelerate query speed. RDBM systems always has a materialized view solution.  
+This extra view called ["materialized view"](https://github.com/LunarBaseEngin/LunarBase/wiki/Eventual-consistency), known as a traditional methodology to accelerate query speed. RDBM systems always have their own materialized view solutions.  
 
 For simplicity, we use one table to represent one data model. The following example is a common scenario in an e-commerce site: users have profiles and users purchase products. Then we have two data models: user and order. The task for demonstration is quite simple but not straightforward: list top 100 the most popular products (with at least 4 stars popularity) purchased by all the users who are aging from 25 to 35.
 
