@@ -128,4 +128,4 @@ average range query costs(ms): 28.6333 (ms)
 average point query costs(ms): 0.012(ms)   
 ```  
   
-Apparently, Gauss distributed query has a higher cache hit rate than the uniformly distributed ones. In real applications, Gauss or other distributions with peaks mimics well the real hot/cold data distribution, say, most recent visitation, most active user groups, etc. 
+Apparently, Gauss distributed query has a higher cache hit rate than the uniformly distributed ones. In real applications, Gauss or other distributions with peaks simulate better the real hot/cold data model, say, well sold items, most active users/groups, etc. 
