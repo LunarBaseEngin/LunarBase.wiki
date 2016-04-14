@@ -89,7 +89,7 @@ Apparently, more searchable columns costs more time to insert.
 Group 1, small range, small cache, uniformly distributed query keys:
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB  
-cache_records_in_memory = 18  
+cache_records_in_memory = 1 << 18   
 search table = order_user_view   
 search columns = payment, name, product  
 total records = 10,000,000  
@@ -103,7 +103,7 @@ average point query costs(ms):  0.016008400 (ms)
 Group 2, middle range, small cache, uniformly distributed query keys:    
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB 
-cache_records_in_memory = 18   
+cache_records_in_memory = 1 << 18   
 search table = order_user_view   
 search columns = payment, name, product  
 total records = 10,000,000  
@@ -117,7 +117,7 @@ average point query costs(ms): 0.010(ms)
 Group 3, middle range, small cache, Gauss distributed query keys:    
 ```  
 dbname = /data/rocku/DBTest/RTSeventhDB 
-cache_records_in_memory = 18     
+cache_records_in_memory = 1 << 18      
 search table = order_user_view   
 search columns = payment, name, product  
 total records = 10,000,000  
