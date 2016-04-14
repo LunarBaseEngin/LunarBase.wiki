@@ -1,5 +1,5 @@
-#10 minuts getting started
-Runnable java examples are under the folder [example](https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/Examples), clone this project to your desktop, and run it for yourself:
+![image](https://github.com/LunarBaseEngin/LunarBase/blob/master/images/Logo_db_50_50.png)#10 minuts getting started
+Runnable examples are under the folder [example](https://github.com/LunarBaseEngin/Application/tree/master/src/LCG/Examples), clone this project to your desktop, and run it for yourself.
 
 [creation.conf](https://github.com/LunarBaseEngin/Application/blob/master/creation.conf) is the configure file that tells LunarBase how to initialize a database. Any parameters in the [creation example](https://github.com/LunarBaseEngin/Application/blob/master/creation.conf) can be changed to meet your requirements. For example, if you need to cache the hottest 1 million records in memory, you shall change the parameter cache_records_in_memory = 20, (1 << 20 = 1 million). Of course, all the runtime tunable parameters can be changed at any time the db running.
 
