@@ -11,7 +11,7 @@ running on the same server.
 If your site has a high traffic and your server has many services consuming memories, we may suggest you turn on ```rt_virtual_mem_enabled = on```. 
 
 In this mode, user can specify the maximum physical memory shall be allocated, and if the data increasing needs more, 
-LunarMax swaps cold pages to its own swap space (```rt_vm_swap = /home/feiben/DBTest/Swap```). 
+LunarMax swaps cold pages to its own swap space (e.g. ```rt_vm_swap = /home/feiben/DBTest/Swap```). 
 The maximum physical memory is well managed in this mode.
 
 Set rt_max_memory = 28, then at most 256MB = 1 << 28 physical memory can be allocated. Which means LunarBase has no 
