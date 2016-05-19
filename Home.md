@@ -18,7 +18,7 @@ LunarBase has no pre-defined schema for your data. You may extend your data mode
 #Materialized view
 Besides the basic CRUD(Create, Read, Update, Delete) operations that a database shall provide, LunarBase achieves ACID by L-transaction interface that gets eventually consistency data. Operations like JOIN in traditional RDBMSs, are supported via materialized view by LunarMView. Materialized view separates read and write, then greatly accelerates query speed, and gets eventually consistency for any data updates. For very busy sites with data modeled by tons of 1-to-1, 1-to-many, many-to-many relations, LunarMView is the suitable interface managing this.  
 
-#Real time LunarMax  
+#Multi-dimensional Real time LunarMax  
 For records stored, user queries any column by specifying its value he seek. Queries are ```"payment=300", "payment=300 AND 10<= age <=25"```, or something like these. These functionalities are supported by [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for its mechanism and usage.
 
 Vertical scalability, real time computation, big memory and none-pause garbage collection, join relational tables, transactional log, these features together make LunarBase your best choice for your forever-online business.  
