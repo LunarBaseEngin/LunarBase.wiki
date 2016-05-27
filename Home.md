@@ -11,6 +11,8 @@ On the JVM side, garbage collection (G1 as default) brings fast engineering but 
 
 [LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU) offers a better solution in memory control, letting JAVA programmers to delete/free the memory that they newed/allocated, just like what C/C++ programmer do. Therefor the efficiency of data process has an insurance. 
 
+Life cycles of objects, containing the data you care, now is under the control of programmer again, based on which, LunarBase breaks the restriction of JVM and pushes the boundary of performance to what the bare mental has.
+
 #Big memory
 Administrators are enabled to configure a big direct memory caching hot data for quick access. Never need to deploy another third party cache solution. It is not only cost effective, but also much more important for data consistency and validation. These are pains-in-coding if applications have no choice but independent outer cache solutions. Consult [why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache) for an elaboration on this subject.   
 
