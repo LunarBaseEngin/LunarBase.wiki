@@ -1,4 +1,6 @@
-As of now, LunarBase only runs on X86+Linux platform.  The minimum system should be:    
+As of now, LunarBase only runs on X86+Linux platform. There is no dependency of other softwares/packages/runtimes except the JVM and GCC runtimes, since it is the rule no.1 of the design of LunarBase: keep the environment neat, user has no need to manage many configure files from many third party packages. 
+
+The minimum system should be:    
  1. X86 platform;  
  2. 2 cores of CPU;   
  3. 4GB memory;  
