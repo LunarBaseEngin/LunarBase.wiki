@@ -14,7 +14,6 @@ In this mode, user can specify the maximum physical memory shall be allocated, a
 LunarMax swaps cold pages to its own swap space (e.g. ```rt_vm_swap = /home/feiben/DBTest/Swap```). 
 The maximum physical memory is well managed in this mode.
 
-Set rt_max_memory = 28, then at most 256MB = 1 << 28 physical memory can be allocated. Which means LunarBase has no 
-resource race against other services. 
+Set ```rt_max_memory = 28```, then at most ```256MB = 1 << 28``` physical memory for every column can be allocated. Which means LunarBase has no resource race against other services. 
 
 We strongly suggest user to locate the swap space on a SSD device for quick virtual memory data exchange.  
