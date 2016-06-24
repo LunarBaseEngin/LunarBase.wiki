@@ -2,7 +2,7 @@ Records may coming from a network channel or a local invocation. LunarBase packs
 
 All the records are constructed as ```Strings```, and are in this format: 
 ```		 
-		String[] records = new String[6];
+		String[] records = new String[n];
 		records[0] = "{name=jackson, payment=500, age=36}";
 		records[1] = "{name=jackson, payment=900, age=25, commnet=[\" jackson has payed 5 times this week to buy this phone, it is weired, please confirm with Jackson if his account is used by himself.\"]}";
 		records[2] = "{name=John, payment=600, age=36, comment=[\" John win his coupon as a faithful client, send him the gift by this weekend.\"]}";
