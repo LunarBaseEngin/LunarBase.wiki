@@ -26,7 +26,8 @@
 4.3 [Table space](https://github.com/LunarBaseEngin/LunarBase/wiki/TableSpace)  
 
 5 [**Insertion**](https://github.com/LunarBaseEngin/LunarBase/wiki/Insert)  
-5.1 [**Insert as normal record**](https://github.com/LunarBaseEngin/LunarBase/wiki/insert-as-normal-record)   
+5.1 [Insert as normal record](https://github.com/LunarBaseEngin/LunarBase/wiki/insert-as-normal-record)   
+5.2 [Insert to search engine](https://github.com/LunarBaseEngin/LunarBase/wiki/insert-to-search-engine)  
 
 6 [**Point Query**](https://github.com/LunarBaseEngin/LunarBase/wiki/Query)  
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/LunarBase/wiki/ResultHandler)  
