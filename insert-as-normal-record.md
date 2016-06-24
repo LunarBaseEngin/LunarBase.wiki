@@ -1,4 +1,4 @@
-Records may coming from a network channel or a local invocation. LunarBase packs records into an internal object ```IncommingRecords(records_array)```, and send it to task center. Then default executor recognize this object and just save them to storage. Task center returns failure records, programmer must handle it himself. 
+Before inserting, the table where records target to must have create the searchable columns by interface ```addSearchable(data_type, column_name)```. Currently, LunarBase supports data types including string, integer, float.
 
 ```
 String db_root = "/home/feiben/DBTest/RTSeventhDB";  
