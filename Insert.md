@@ -13,10 +13,10 @@ There are two modes we can go forward:
 ```
 LunarTable.addSearchable("int","payment");
 ```		
-which tells LunarBase that on the column "payment", we can perform point query like "payment=500", or range query "payment > 100 AND payment < 1000".
+which tells LunarBase that on the column ```"payment"```, we can perform point query like ```"payment=500"```, or range query ```"payment > 100 AND payment < 1000"```.
 
 And the other much powerful mode:
 ```
 LunarTable.addFulltextSearchable("comment");
 ```
-Then 		LunarBase accepts keywords like "win, client, gift,..." and returns you the results whose column "comment" has content containing these keywords.
+Then 		LunarBase accepts keywords like ```"win, client, gift,..."``` and returns you the results whose column ```"comment"``` has content containing these keywords.
