@@ -8,18 +8,18 @@ rt_mode = off
 
 As a real time database. Turning ```rt_mode``` on will boot up LunarMax engine for any real-time tasks. Details for this mode is in [chapter 3](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax):    
 ```
-full_index_mode = off
+search_engine_mode = off
 rt_mode = on
 ```
 
 As a full indexed database, which means every property of any record is searchable.  With full indexed mode, LunarBase is easily going to be a search engine. Be noticed, this mode will not be stable until version 1.0 release. 
 ```
-full_index_mode = on
+search_engine_mode = on
 rt_mode = off
 ```
 
 Both real-time and full indexed:  
 ```
-full_index_mode = on
+search_engine_mode = on
 rt_mode = on
 ```
