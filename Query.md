@@ -2,8 +2,8 @@ We query any property with any value, if exists. Never need to specify which one
 
 select records where age=25, LunarBase returns:  
 ```  
-docID = 99, Value = {name=michale, age=25, payment=800, date=20150728};  
-docID = 105, Value = {name=frank, age=25, payment=1200, date=20150729};  
+recID = 99, Value = {name=michale, age=25, payment=800, date=20150728};  
+recID = 105, Value = {name=frank, age=25, payment=1200, date=20150729};  
 ......
 ```
 Millions of records matching the query in DB.  
