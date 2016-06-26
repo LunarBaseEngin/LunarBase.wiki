@@ -1,6 +1,4 @@
-We publish LunarBase as a doc-oriented NoSQL database, not merely a key-value store or a cache solution. Since a big cache system is self-contained, LunarBase has a low deployment dependency and cost, you don't have to deploy another k-v cache for you hot data anymore.
-
-It is:
+LunarBase is:
 
 with a persistent data storage;
 
@@ -8,11 +6,11 @@ with LunarMax, an engine managing an in-memory file system for real-time computa
 
 with a self-contained big cache system, enabled concurrency, high throughput capability;
 
-Free scalable, document-oriented without predefined schema, as all NoSQL database designed for;  
+free vertical scalable, without predefined schema;  
 
-LunarBase has extremely fast retrieval speed, within 20-ms response time for a normal X86 server;
+integrates both db column index and full-text index, hence you will have extremely fast retrieval speed, within 20-ms response time for a normal X86 server;
 
-for multiple purpose. One DB for both data storage and search, and even full text engine with simple word parsing plugins;
+for multiple purpose. One DB for both data storage, column search, and even full text engine with simple word parsing plugins;
 
 A single node supports:
 
