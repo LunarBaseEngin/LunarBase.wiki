@@ -20,3 +20,14 @@ And the other much powerful mode:
 LunarTable.addFulltextSearchable("comment");
 ```
 Then 		LunarBase accepts keywords like ```"win, client, gift,..."``` and returns you the results whose column ```"comment"``` has content containing these keywords.
+
+#Reserved characters
+```
+=
+[\"
+\"]
+,
+{
+}
+```
+Any characters appear within the pair ```[\"   \"]``` will be ignored, including the reserved ones. But if a column contains incomplete inclusion, it will cause severe error in parsing: ```[\"  [\"  \"]``` or ```[\"   \"]  \"]```.
