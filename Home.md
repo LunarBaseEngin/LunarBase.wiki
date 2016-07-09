@@ -17,7 +17,7 @@ Life cycles of objects, containing the data you care, now is under the control o
 Not only the memory that generates garbage, the search engines, file systems, or any database storage system also create fragments. 
 Since as of now, underlying hardware is block based device, the fragmentation is inevitable. Search engines like lucene or sphinx perform defragmentation after a certain period of writing, re-organizing the disk blocks by moving small pieces of data into a contiguous space. 
 
-In Lunarbase, disk defragmentation is amortized during the service is running. When the backend thread detects the fragments reach a threshold, it starts up to move the relevant data to a new contiguous block space, and mark these fragments as available for new small piece of data writing. 
+In Lunarbase, disk defragmentation is amortized during the service running. When the backend thread detects the fragments reaching a threshold, it starts up to move the relevant data to a new contiguous block space, and mark these fragments as available for new small piece of data writing. 
 
 #Big memory
 Administrators are enabled to configure a big direct memory caching hot data for quick access. Never need to deploy another third party cache solution. It is not only cost effective, but also much more important for data consistency and validation. These are pains-in-coding if applications have no choice but independent outer cache solutions. Consult [why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache) for an elaboration on this subject.   
