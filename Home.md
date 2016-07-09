@@ -13,7 +13,7 @@ On the JVM side, garbage collection technique brings fast engineering but causes
 
 Life cycles of objects, containing the data you care, now is under the control of programmer again, based on which, LunarBase breaks the restriction of JVM and pushes the boundary of performance to what the bare mental has.
 
-#Active disk fragment collector 
+#Active defragmentation 
 Not only the memory that generates garbage, the search engines, file systems, or any data base storage system also create fragments. 
 Since as of now, underlying hardware is block based device, the fragmentation is inevitable. Search engines like lucene or sphinx perform defragmentation after a certain period of writing, re-organizing the disk blocks by moving small pieces of data into a contiguous space. 
 
