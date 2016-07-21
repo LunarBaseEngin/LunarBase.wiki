@@ -1,4 +1,4 @@
-Trouble: In start DB, if you get error:  
+1. Trouble: In start DB, if you get error:  
 ``` /usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.18' not found  ```  
 
 Try:  
