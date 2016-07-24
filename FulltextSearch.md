@@ -14,6 +14,7 @@ String query = "feedback against(\" keyword1, keyqord2 + keyword3\")";
 ArrayList<Record32KByte> result = db_instance.queryFulltext(table, query);    
 ```   
 
-```against``` is the retained keyword of the query grammar.
+```against``` is the retained keyword of the query grammar. ```Comma(,)```, ```space```, and ```plus(+)``` stand for the binary logical relationship among keywords respectively as: or, or, and.
+ 
 
 For natural languages other than English, user shall implement his own tokenizer that parses the text into entities, words, names etc. Seek how to do it under this package of full-text search. 
