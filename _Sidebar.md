@@ -32,8 +32,8 @@
 6 [**Point Query**](https://github.com/LunarBaseEngin/LunarBase/wiki/Query)  
 6.1 [Result Handler: register your own event handler](https://github.com/LunarBaseEngin/LunarBase/wiki/ResultHandler)  
 6.2 [Interpreter Pattern: complex query conditions](https://github.com/LunarBaseEngin/LunarBase/wiki/InterpreterPattern)  
-
-7 [**Range Query**](https://github.com/LunarBaseEngin/LunarBase/wiki/RangeQuery)  
+6.3 [Range Query](https://github.com/LunarBaseEngin/LunarBase/wiki/RangeQuery)  
+6.4 [Fulltext Search]()  
 
 8 [**Deletion**](https://github.com/LunarBaseEngin/LunarBase/wiki/Deletion)  
  
