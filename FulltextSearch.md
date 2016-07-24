@@ -6,7 +6,7 @@ db_instance.getTable(table).addFulltextSearchable(column);
 ``` 
 Then records that contain the column data will be indexed.  
 
-Query language is quite similar to the query language of Mysql:    
+Query language is quite similar to the counterpart of Mysql:    
 
 ```  
 String table = "sales";  
