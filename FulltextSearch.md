@@ -2,11 +2,11 @@ In order to support the natural language search for tons of text contents, we ca
 ```
 String table = "sales";
 String column = "feedback";
-db_instance.getTable(table).addFulltextSearchable(column);
+db_instance.getTable(table).addFulltextSearchable(column);  
 ``` 
-Then records that contain the column data will be indexed into an inverted table.
+Then records that contain the column data will be indexed.  
 
-The fulltext search in Lunarbase is quite similar to the query language of Mysql.  
+Query language is quite similar to the query language of Mysql:    
 
 ```  
 String table = "sales";  
