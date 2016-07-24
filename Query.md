@@ -1,6 +1,6 @@
-We query any property with any value, if exists. Never need to specify which one is the key when inserting a record. Simple and Happy programming.
+We query on any column with any value, if exists. Here we begin with an example:  
 
-select records where age=25, LunarBase returns:  
+Select records where ```age=25```, LunarBase returns:  
 ```  
 recID = 99, Value = {name=michale, age=25, payment=800, date=20150728};  
 recID = 105, Value = {name=frank, age=25, payment=1200, date=20150729};  
