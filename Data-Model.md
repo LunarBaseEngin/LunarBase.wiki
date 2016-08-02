@@ -9,7 +9,7 @@ records in the following simple formart:
 ......
 ```
 
-**name, age, payment, date** and all these alike are columns, programmers need no definition of the schema before inserting real data. The columns are searchable after invoke ``` addSearchable(String column_name) ``` or ``` addFulltextSearchable(String column_name) ``` explicitly. Lunarbase build column storage for every column that is added. 
+**name, age, payment, date** and all these alike are columns, programmers need no definition of the schema before inserting real data. The columns are searchable after invoke ``` addSearchable(String column_name) ``` or ```[ addFulltextSearchable(String column_name)]```(https://github.com/LunarBaseEngin/LunarBase/wiki/insert-to-search-engine) explicitly. Lunarbase build column storage for every column that is added. 
 
 
 Records has a size limitation up to 32KB. Exceeding part of a record will be discarded.
