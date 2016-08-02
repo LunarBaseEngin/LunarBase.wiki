@@ -59,7 +59,7 @@ how many records have mentioned about ```"phone"```. Then it is the scenario of 
 
 ```
 
-After insertion, then we search by keyword "phone":
+After insertion, we search by keyword "phone":
 
 ```				 
 						    int[] key_ids = l_db.queryFullTextIDs(table, "comment","phone",0);
