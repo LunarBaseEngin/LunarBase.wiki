@@ -9,9 +9,10 @@ records in the following simple formart:
 ......
 ```
 
-**name, age, payment, date** and all these alike are Properties, programmers need no further work to tell Lunarbase which one is the key explicitly. Any Property followed by ```=``` and the value together is a key, searchable with equal performance. Properties with ```:``` is not searchable, just stored in LunarBase. 
+**name, age, payment, date** and all these alike are columns, programmers need no definition of the schema before inserting real data. The columns are searchable after invoke ``` addSearchable(String column_name) ``` or ``` addFulltextSearchable(String column_name) ``` explicitly. Lunarbase build column storage for every column that is added. 
 
-Records has a weak size limitation up to 32KB. User can commit records bigger than 32KB, but the performance is not as good as records with length less than 32kb.
+
+Records has a size limitation up to 32KB. Exceeding part of a record will be discarded.
 
 Log system is first of all we implemented, every command user commits is recorded before execute real database operation:  
 ```
@@ -20,12 +21,12 @@ Log system is first of all we implemented, every command user commits is recorde
 **succeed**@ insert: {name=jackson, age=45, degree=master, address=somewhere, payment=2000, description=["great, it's free!]"};  
 ```
 
-**Schema Free**, all properties is added on demand. As what the example illustrates, name, age, payment, date appears when new records inserted. In future, the coming data may includes new properties like address, school, LunarBase recognizes these, and stores them automatically:  
+**Schema Free**, all columns are added on demand. As what the example illustrates, name, age, payment, date appears when new records inserted. In future, the coming data may includes new columns like address, school, LunarBase recognizes these, and stores them automatically:  
 ```
 property@ name, age, payment, date, degree, favorite......
 ```
 
 **Remark**:  
-Properties of a Data Application is the very first thing need to be clear when start to design and program in old days. But now, the data types variants much more frequently than before, no one has the ability to know the future category a bunch of data belongs to.
+Columns of a Data Application is the very first thing need to be clear when start to design and program in old days. But now, the data types variants much more frequently than before, no one has the ability to know the future category a bunch of data belongs to.
 
 This is what the industry calls ** Scalability** and **Flexibility**, an advantage of NoSQL database.
