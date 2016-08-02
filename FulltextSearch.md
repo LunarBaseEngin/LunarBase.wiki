@@ -17,4 +17,4 @@ ArrayList<Record32KByte> result = db_instance.queryFulltext(table, query);
 Where ```against``` is the retained keyword of the query grammar. ```Comma(,)```, ```space```, and ```plus(+)``` stand for the binary logical relationship among keywords respectively as: or, or, and.
  
 
-For natural languages other than English, user shall implement his own tokenizer that parses the text into entities, words, names etc. Seek how to do it in this [complete example](https://github.com/LunarBaseEngin/LunarBase/blob/master/src/LCG/Examples/FullText/queryGrammaFullTextEngine.java) of full-text search. 
+For natural languages other than English, user shall implement his own tokenizer that parses the text into entities, words, names etc. Following this [complete example](https://github.com/LunarBaseEngin/LunarBase/blob/master/src/LCG/Examples/FullText/queryGrammaFullTextEngine.java) of full-text search to learn how to do it. 
