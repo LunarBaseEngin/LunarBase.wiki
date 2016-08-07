@@ -1,6 +1,6 @@
 **Roadmap of LunarBase is**:  
 
-**0.8.1 Beta**: Support real time big data processing by LunarMax technology. Now released, Point query and Range query are both supported by LunarMax.
+**0.8.1 Beta**: Support real time big data processing by [LunarMax](https://github.com/LunarBaseEngin/LunarBase/wiki/Real-Time-Analysis:-LunarMax) technology. Now released, Point query and Range query are both supported by LunarMax.
 
 **0.8.2 Beta**: full-text search, distributed data storage and search, virtual-node for data auto-sharding.
 
