@@ -14,10 +14,10 @@ On the JVM side, garbage collection technique brings fast engineering but causes
 Life cycles of objects, containing the data you care, now is under the control of programmer again, based on which, LunarBase breaks the restriction of JVM and pushes the boundary of performance to what the bare mental has.
 
 #Active defragmentation 
-Not only the memory that generates garbage, the search engines, file systems, or any database storage system also create fragments. 
+Not only the memory that generates garbage, search engines, file systems, or any database storage system also create fragments. 
 Since as of now, underlying hardware is block based device, the fragmentation is inevitable. Search engines like lucene or sphinx perform defragmentation after a certain period of writing, re-organizing the disk blocks by moving small pieces of data into a contiguous space. 
 
-In Lunarbase, disk defragmentation is amortized during the service running. When the backend thread detects the fragments reaching a threshold, it starts up to move the relevant data to a new contiguous block space, and mark these fragments as available for new small piece of data writing. 
+In Lunarbase, disk defragmentation is amortized during the service running. When the backend thread detects the fragments reaching a threshold, it starts up to move the relevant data to a internal queue, waiting to be merged into a new contiguous block space, and marks these fragments as available for new small piece of data writing.  
 
 #Big memory
 Administrators are enabled to configure a big direct memory caching hot data for quick access. Never need to deploy another third party cache solution. It is not only cost effective, but also much more important for data consistency and validation. These are pains-in-coding if applications have no choice but independent outer cache solutions. Consult [why internal big cache](https://github.com/LunarBaseEngin/Application/wiki/Why-Internal-Big-Cache) for an elaboration on this subject.   
@@ -28,7 +28,9 @@ Since memory is a critical resource for server applications, Lunarbase allows yo
 LunarBase has no pre-defined schema for your data. You may extend your data model at any time to meet your business updates. The records in LunarBase is in this format: ```"{name=jackson, payment=500, age=36}" ```, while any property can be added or removed in the future use. Chapter [insertion](https://github.com/LunarBaseEngin/LunarBase/wiki/Insert) has more discussion on this subject.   
 
 #Materialized view
-Besides the basic CRUD(Create, Read, Update, Delete) operations that a database shall provide, LunarBase achieves ACID by L-transaction interface that gets eventually consistency data. Operations like JOIN in traditional RDBMSs, are supported via materialized view by LunarMView. Materialized view separates read and write, then greatly accelerates query speed, and gets eventually consistency for any data updates. For very busy sites with data modeled by tons of 1-to-1, 1-to-many, many-to-many relations, LunarMView is the suitable interface managing this.  
+Besides the basic CRUD(Create, Read, Update, Delete) operations that a database shall provide, operations like JOIN in traditional RDBMSs, are supported via materialized view by LunarMView. Materialized view separates read and write, then greatly accelerates query speed, and gets eventually consistency for any data updates. For very busy sites with data modeled by tons of 1-to-1, 1-to-many, many-to-many relations, LunarMView is the suitable solution in managing this.  
+
+Materialized view is not the only solution for data consistency. When embedding LunarBase to a distributed system, consistency may be achieved via distributed message system, 2-phase commitment or its enhancement Percolator transaction model(from google). All are candidates for distributed transaction solution.   
 
 #Multi-dimensional Real time LunarMax  
 For records stored, user queries any column by specifying its value he seek. Queries are ```"payment=300", "payment=300 AND 10<= age <=25"```, or something like these. These functionalities are supported by [LunarMax](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax) real time engine. Consult chapter "[real time computation](https://github.com/LunarBaseEngin/Application/wiki/Real-Time-Analysis:-LunarMax)" for its mechanism and usage.
