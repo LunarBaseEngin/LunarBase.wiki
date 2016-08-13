@@ -9,7 +9,7 @@ The key challenge for a server end software is the memory fragments generated af
 
 On the JVM side, garbage collection technique brings fast engineering but causes pause in big throughput applications. When we handle billions of object via network/memory, GC may takes even more time than dealing with the data itself. Using ```sun.misc.Unsafe``` is an option to precisely control the memory, serializing/de-serializing objects to the off-heap memory. But oracle has no guarantee that the ```Unsafe``` interfaces will be in the future JVM releases, since it is not following the JAVA philosophy.
 
-[LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU) offers a better solution in memory control, letting JAVA programmers to delete/free the memory that they newed/allocated, just like what C/C++ programmer do. Therefor the efficiency of data process has an insurance. 
+[LunarMMU](https://github.com/LunarBaseEngin/Application/wiki/Memory-Management:-LunarMMU) offers a better solution in memory control, letting JAVA programmers to delete/free the memory that they newed/allocated, just like what C/C++ programmers do. Therefor the efficiency of data process has an insurance. 
 
 Life cycles of objects, containing the data you care, now is under the control of programmer again, based on which, LunarBase breaks the restriction of JVM and pushes the boundary of performance to what the bare mental has.
 
