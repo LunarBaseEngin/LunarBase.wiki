@@ -33,8 +33,8 @@ how many records have mentioned about ```"phone"```. Then it is the scenario of 
   		{	
     			l_db.createTable(table); 
 			    l_db.openTable(table);
-    			LunarTable tt = l_db.getTable(table);
-    			tt.addSearchable("string", "name");
+    			LunarTable tt = l_db.getTable(table);  
+   
 					
 			    /*
 			     * Step 2: add the column "comment" to lunarbase search engine.
@@ -62,18 +62,22 @@ how many records have mentioned about ```"phone"```. Then it is the scenario of 
 After insertion, we search by keyword "phone":
 
 ```				 
-						    int[] key_ids = l_db.queryFullTextIDs(table, "comment","phone",0);
-						    if(key_ids == null)
-			    			{
-							      System.out.println("no results found");
-							      return;
-						    }
-			    			ArrayList<Record32KBytes> recs = l_db.fetchRecords(table, key_ids);
+    FTQueryResult result = l_db.queryFullText(table, "comment", "purchases",0);
+		
+						    if(result.resultCount() == 0)
+    		{
+        			System.out.println("no results found");
+			        l_db.closeDB();
+        			return;
+    		}  
+
+			    int top_n =1000;
+		    ArrayList<Record32KBytes> recs = result.fetchRecords(top_n);
 				
-			    			for(int i=0;i<key_ids.length;i++)
-			    			{
-							      System.out.println(key_ids[i] + ": "+recs.get(i).recData());
-						    }
+			    for(int i=0 ;i<recs.size() ;i++)
+		    {
+        			System.out.println(recs.get(i).getID() + ": "+recs.get(i).recData());
+    		}
 				  
 						    if(l_db!=null)
 						    {
