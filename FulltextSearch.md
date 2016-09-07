@@ -11,7 +11,23 @@ Query language is quite similar to the counterpart of Mysql:
 ```  
 String table = "sales";  
 String query = "feedback against(\" keyword1, keyqord2 + keyword3\")";  
-ArrayList<Record32KByte> result = db_instance.queryFulltext(table, query);    
+ 
+FTQueryResult result = l_db.queryFullText(table, query);
+		
+		if(result.resultCount() == 0)
+		{
+    			System.out.println("no results found");
+    			l_db.closeDB();
+    			return;
+		}
+		
+		int top_n =1000;
+		ArrayList<Record32KBytes> recs = result.fetchRecords(top_n);
+				
+		for(int i=0 ;i<recs.size() ;i++)
+		{
+    			System.out.println(recs.get(i).getID() + ": "+recs.get(i).recData());
+		}
 ```   
 
 Where ```against``` is the retained keyword of the query grammar. ```Comma(,)```, ```space```, and ```plus(+)``` stand for the binary logical relationship among keywords respectively as: or, or, and.
