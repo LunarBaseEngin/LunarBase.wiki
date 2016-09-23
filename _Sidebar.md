@@ -24,6 +24,7 @@
 4.1 [Three modes](https://github.com/LunarBaseEngin/LunarBase/wiki/three-mode)  
 4.2 [creation.conf settings](https://github.com/LunarBaseEngin/LunarBase/wiki/creation.conf-settings)  
 4.3 [Table space](https://github.com/LunarBaseEngin/LunarBase/wiki/TableSpace)  
+4.4 [Multiple Instance](https://github.com/LunarBaseEngin/LunarBase/wiki/DBTaskCenter-Or-Multiple-DBInstance)  
 
 5 [**Insertion**](https://github.com/LunarBaseEngin/LunarBase/wiki/Insert)  
 5.1 [Insert as normal record](https://github.com/LunarBaseEngin/LunarBase/wiki/insert-as-normal-record)   
