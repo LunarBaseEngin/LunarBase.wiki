@@ -1,8 +1,8 @@
 ```LunarDB.getStatus()``` returns the current status of this db instance. The enumeration of status is:  
 ```
-onWaiting: database is waiting for any API invocation;    
-		onCreating: is creating an new database, specified by creation.conf;    
-		onClosing: database is closing now;    
+onWaiting: database is waiting for any API invocation;  
+		onCreating: is creating an new database, specified by creation.conf;  
+		onClosing: database is closing now;  
 		onOpening: database is opening now;    
 		closed: database has been closed;    
 		onReading: database is in reading records, or executing a query;    
