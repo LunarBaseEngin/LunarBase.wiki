@@ -8,7 +8,7 @@ To perform range query, user must turn on LunarMax real-time module. Consult [Lu
  */   
 
 QueryRange sq = new QueryRange(table, "age", 25, 38);
-LFuture<int[][]> result_ids = tc.dispatch(sq);
+LFuture<RGQueryResult> results = tc.dispatch(sq);
 
 ``` 
 ```QueryRange(table, "age", 25, 38)``` is a LunarBase object consists of a name of property, the starting value and the end value user want to search. In this example, the property is ```age```, from 25 to 38. As all kinds of queries, send ```QueryRange``` to ```DBTaskCenter```, then we have the ids of all the satisfying records.
@@ -16,17 +16,14 @@ LFuture<int[][]> result_ids = tc.dispatch(sq);
 
 ```
 /*
- * Step 2: we have a result ids, which is 2 dimension:
- * result_ids1[0]: all the ages between 25 to 38
- * result_ids1[1]: all the records that match
+ * Step 2: we have a result of type RGQueryResult, which keeps the records that drop in the range 25 to 38. 
+ * What we have to do is call its interface fetchRecords(), then returns a list of results.
  */
-if(result_ids.get()!=null)
-{
-  LFuture<ArrayList<Record32KBytes>> results = 
-                    tc.dispatch(new QueryRecs(table, result_ids.get()[1]));	
-
-  tc.dispatch(new QueryResult(results.get()));
-}
+if(results.get().resultCount() >= 0)
+		{
+    			ArrayList<Record32KBytes> recs = results.get().fetchRecords();	
+    			tc.dispatch(new QueryResult(recs));
+		}
 ```
 
 The return results is a two dimensional array that keeps the value-id pair:
