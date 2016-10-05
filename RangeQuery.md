@@ -11,13 +11,15 @@ QueryRange sq = new QueryRange(table, "age", 25, 38);
 LFuture<RGQueryResult> results = tc.dispatch(sq);
 
 ``` 
-```QueryRange(table, "age", 25, 38)``` is a LunarBase object consists of a name of property, the starting value and the end value user want to search. In this example, the property is ```age```, from 25 to 38. As all kinds of queries, send ```QueryRange``` to ```DBTaskCenter```, then we have the ids of all the satisfying records.
+```QueryRange(table, "age", 25, 38)``` is a LunarBase object consists of a name of column, the starting value and the end value user wants to search. In this example, the column is ```age```, from 25 to 38. As all kinds of queries, send ```QueryRange``` to ```DBTaskCenter```, then we have the ```RGQueryResult``` of all the satisfying records.
  
 
 ```
 /*
- * Step 2: we have a result of type RGQueryResult, which keeps the records that drop in the range 25 to 38. 
- * What we have to do is call its interface fetchRecords(), then returns a list of results.
+ * Step 2: we have a result of type RGQueryResult, which keeps the records  
+ * that drop in the range 25 to 38.  
+ * What we have to do is call its interface fetchRecords(),  
+ * then returns a list of results.
  */
 if(results.get().resultCount() >= 0)
 		{
