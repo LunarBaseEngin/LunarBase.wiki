@@ -28,9 +28,14 @@ if(results.get().resultCount() >= 0)
 		}
 ```
 
-The return results is a two dimensional array that keeps the value-id pair:
-```[25, 1],[25, 3],[26, 4],[27, 8],[29, 12],[32, 18],[39, 19],...```  
-The first dimension is the values of all ```"age"```, while the second dimension is the record ids maintained internally by LunarBase.
+The results is kept in an object of ```RGQueryResult```, whose major interfaces are:  
+``` 
+resultCount(): how many results falling into the range;  
+fetchRecords(): get all the results as a list;
+fetchRecords(int top_n): get the top n results;  
+fetchRecords(int from, int count): paging the results, for rendering them on each page of screen;  
+
+```
 
 
 This source code is under the package of LCG.Examples, the [seventh example](https://github.com/LunarBaseEngin/Application/blob/master/src/LCG/Examples/Case7SearchRange.java). Range query and point query combined together will meet the most of data retrieval requirements. Results get from db storage to main memory, then we can do further analysis on it. To learn how to construct a complex multi-dimensional query, please check out previous sector [interpreter pattern](https://github.com/LunarBaseEngin/Application/wiki/InterpreterPattern). 
