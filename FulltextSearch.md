@@ -32,5 +32,12 @@ FTQueryResult result = l_db.queryFullText(table, query);
 
 Where ```against``` is the reserved keyword of the query grammar. ```Comma(,)```, ```space```, and ```plus(+)``` stand for the binary logical relationship among keywords respectively as: or, or, and.
  
+The search results is kept in an object of ```FTQueryResult ```, whose major interfaces are:  
+``` 
+resultCount(): how many results falling into the range;  
+fetchRecords(): get all the results as a list;
+fetchRecords(int top_n): get the top n results;  
+fetchRecords(int from, int count): paging the results, for rendering them on each page of screen;  
+``` 
 
-For natural languages other than English, user shall implement his own tokenizer that parses the text into entities, words, names etc. Following this [complete example](https://github.com/LunarBaseEngin/LunarBase/blob/master/src/LCG/Examples/FullText/queryGrammaFullTextEngine.java) of full-text search to learn how to do it. 
+For natural languages other than English, user shall implement its own tokenizer that parses the text into entities, words, names etc. Following this [complete example](https://github.com/LunarBaseEngin/LunarBase/blob/master/src/LCG/Examples/FullText/queryGrammaFullTextEngine.java) of full-text search to learn how to do it. 
