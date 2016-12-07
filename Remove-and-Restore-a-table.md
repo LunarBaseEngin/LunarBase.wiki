@@ -4,7 +4,8 @@ LunarBase exposes two APIs to REMOVE and RESTORE a table.
 #Remove  
 ```
 LunarDB l_db = LunarDB.getInstant();
-String table_to_be_removed = "test_table";
+String table_to_be_removed = "test_table";  
+
 l_db.removeTable(table_to_be_removed );
 ```
 
@@ -15,7 +16,8 @@ When database restarts, this table will not be loaded. Nothing can be inserted i
 #Remove  
 ```
 LunarDB l_db = LunarDB.getInstant();
-String table_is_removed = "test_table";
+String table_is_removed = "test_table";  
+
 l_db.restoreTable(table_is_removed);
 ```
 
