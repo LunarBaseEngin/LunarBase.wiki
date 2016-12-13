@@ -1,4 +1,4 @@
-Every table created will be loaded and has its own memory and storage cost. In the case that a table is discarded, or replaced by a new designed version, you may want to remove it from the whole list, release its memory but not to delete its data from storage since it may be in future use.
+Every table created will be loaded when db starts, and has its own memory and storage cost. In the case that a table is discarded, or replaced by a new designed version, you may want to remove it from the whole list, release its memory but not to delete its data from storage since it may be in future use.
 
 LunarBase exposes two APIs to REMOVE and RESTORE a table.  
 #Remove  
