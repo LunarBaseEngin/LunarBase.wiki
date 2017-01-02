@@ -39,4 +39,6 @@ lunar_mmu_build_20151102.jar
 lunar_virtual_file_system_build_20151102.jar  
 ```
 
-For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following from the getting-started examples to the advanced topics will make the learning curve quite smooth.
+For programmers, just need to clone this project to your desktop, where an Eclipse+JDK8 environment is ready.     Following from the getting-started examples to advanced topics will make the learning curve quite smooth.
+
+LunarBase seeks its home path at ```/home/lunarion/```, in the case when db is loading native libraries, it seeks the project root path, if it does not find, it will seek under the home path. We suggest you make the home dir and copy the five engine files to it to ensure LunarBase boot correctly.
