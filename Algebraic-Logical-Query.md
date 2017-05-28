@@ -22,7 +22,7 @@ R[col, lower, upper, lower_inclisive, upper_inclusive],
 T[statement like: col3 against(\"keyword1 + keyword2\")]  
 
 where A stands for logical AND, O stands for logical OR, R stands for range query with lower and upper bound, 
-and T is the [fulltext query statement](https://github.com/LunarBaseEngin/LunarBase/wiki/FulltextSearch).  
+and T is the fulltext query statement.  
  
 nothing more.  
 
