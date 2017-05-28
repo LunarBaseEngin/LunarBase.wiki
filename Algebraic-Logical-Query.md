@@ -6,10 +6,15 @@ e.g. A[O[R[col1, 0, 50, 0,0], R[col2, -1000, 1500, 0,1]], T[col3 against(\"keywo
 means:
 (0<col1<50 OR -1000<col2<=1500) AND ("col3 against(\"keyword1 + keyword2, keyword3\")") AND (1000<=col4<=2000)
 
-The FORM is: A[node, node, node,....node], 
-			O[node, node, node,....node], 
-			R[col, lower, upper, lower_inclisive, upper_inclusive],
-			T[statement like: col3 against(\"keyword1 + keyword2\")]
+The FORM is one of the following four forms: 
+A[node, node, node,....node], 
+O[node, node, node,....node], 
+R[col, lower, upper, lower_inclisive, upper_inclusive],
+T[statement like: col3 against(\"keyword1 + keyword2\")]
+
+where A stands for logical AND, O stands for logical OR, R stands for range query with lower and upper bound, 
+and T is the fulltext query statement. 
+ 
 nothing more.
 
 each node is a FORM.  
