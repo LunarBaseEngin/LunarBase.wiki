@@ -2,9 +2,18 @@ Algebraic Logical Query supports much more complex filter for specific records t
 
 Here is what algebraic logic defines:
 ```
-e.g. A[O[R[col1, 0, 50, 0,0], R[col2, -1000, 1500, 0,1]], T[col3 against(\"keyword1 + keyword2, keyword3\")],R[col4, 1000, 2000, 1,1]]
-means:
-(0<col1<50 OR -1000<col2<=1500) AND ("col3 against(\"keyword1 + keyword2, keyword3\")") AND (1000<=col4<=2000)
+e.g. A[  
+        O[R[col1, 0, 50, 0,0],  
+        R[col2, -1000, 1500, 0,1]],  
+        T[col3 against(\"keyword1 + keyword2, keyword3\")],  
+        R[col4, 1000, 2000, 1,1]  
+      ]  
+means:  
+(0<col1<50 OR -1000<col2<=1500)  
+AND  
+("col3 against(\"keyword1 + keyword2, keyword3\")")  
+AND  
+(1000<=col4<=2000)  
 
 The FORM is one of the following four forms:  
 A[node, node, node,....node],  
