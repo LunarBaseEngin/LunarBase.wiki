@@ -28,7 +28,7 @@ nothing more.
 
 each node is a FORM.  
 ```
-A SQL statement of WHERE clause can be translate to this form easily:  
+A SQL statement of WHERE clause can be translated to this form easily:  
 ```
 String exp = "O[R[score,75,98,1,1], R[score, -10000, 50,0,0]]";
 ```
